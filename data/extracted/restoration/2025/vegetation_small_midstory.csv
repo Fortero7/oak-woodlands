@@ -1,0 +1,867 @@
+Site,Plot,Transect,Size class,Species,Count,Comments,Date,Crew,Entered by
+100M,FBM,1,1,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,FBM,1,2,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,FBM,2,1,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,FBM,2,2,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,FBM,3,1,betlen,1,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,FBM,3,2,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,FBM,4,1,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,FBM,4,2,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,BM,1,1,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,BM,1,2,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,BM,2,1,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,BM,2,2,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,BM,3,1,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,BM,3,2,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,BM,4,1,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+100M,BM,4,2,-,0,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,C,1,1,kallat,54,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,C,1,2,kallat,13,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,C,3,1,kallat,27,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,C,3,2,kallat,26,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,H,1,1,kallat,42,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,H,1,1,vacspp,11,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,H,1,2,kallat,27,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,H,1,2,vacspp,3,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,H,1,2,hamvir,2,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,H,3,1,kallat,37,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,H,3,2,kallat,12,,45866,"Bock, Long, Porter, Torrey",Knapp
+33U,BH,1,1,vacspp,9,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,BH,1,1,kallat,22,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,BH,1,2,kallat,11,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,BH,2,1,kallat,50,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,BH,2,1,vacspp,22,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,BH,2,2,kallat,26,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,B,1,1,kallat,40,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,B,1,1,vacspp,12,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,B,1,1,corame,1,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,B,1,2,kallat,13,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,B,2,1,kallat,22,(2 B Transect 2 Listed),45868,"Bock, Long, Porter, Torrey",Royce
+33U,B,2,2,kallat,8,(2 B Transect 2 Listed),45868,"Bock, Long, Porter, Torrey",Royce
+33U,F,1,1,kallat,43,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,F,1,2,kallat,30,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,F,2,1,kallat,33,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,F,2,2,kallat,15,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FH,1,1,kallat,38,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FH,1,2,kallat,23,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FH,1,2,sasalb,2,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FH,2,1,kallat,19,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FH,2,1,vacspp,4,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FH,2,2,kallat,10,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FBH,1,1,kallat,38,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FBH,1,1,vacspp,1,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FBH,1,2,kallat,82,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FBH,2,1,kallat,53,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FBH,2,1,vacspp,2,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FBH,2,2,kallat,63,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FBH,2,2,corame,1,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FB,1,1,kallat,26,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FB,1,2,kallat,27,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FB,2,1,kallat,17,,45868,"Bock, Long, Porter, Torrey",Royce
+33U,FB,2,2,kallat,12,,45868,"Bock, Long, Porter, Torrey",Royce
+100M,FM,2,1,-,0,,45865,"Emel, Hill",Royce
+100M,FM,2,2,-,0,,45865,"Emel, Hill",Royce
+100M,FM,4,1,-,0,,45865,"Emel, Hill",Royce
+100M,FM,4,2,-,0,,45865,"Emel, Hill",Royce
+100M,FBH,2,1,sasalb,2,,45865,"Emel, Hill",Royce
+100M,FBH,2,1,vacspp,1,,45865,"Emel, Hill",Royce
+100M,FBH,2,2,sasalb,2,,45865,"Emel, Hill",Royce
+100M,FBH,4,1,-,0,,45865,"Emel, Hill",Royce
+100M,FBH,4,2,-,0,,45865,"Emel, Hill",Royce
+100M,FB,2,1,vacspp,10,,45865,"Emel, Hill",Royce
+100M,FB,2,1,kallat,11,,45865,"Emel, Hill",Royce
+100M,FB,2,2,kallat,13,,45865,"Emel, Hill",Royce
+100M,FB,4,1,sasalb,2,,45865,"Emel, Hill",Royce
+100M,FB,4,1,vacspp,7,,45865,"Emel, Hill",Royce
+100M,FB,4,1,kallat,4,,45865,"Emel, Hill",Royce
+100M,FB,4,2,sasalb,13,,45865,"Emel, Hill",Royce
+100M,FB,4,2,kallat,2,,45865,"Emel, Hill",Royce
+100M,BH,2,1,vacspp,2,,45865,"Emel, Hill",Royce
+100M,BH,2,1,kallat,1,,45865,"Emel, Hill",Royce
+100M,BH,2,2,-,0,,45865,"Emel, Hill",Royce
+100M,BH,4,1,kallat,6,,45865,"Emel, Hill",Royce
+100M,BH,4,2,kallat,8,,45865,"Emel, Hill",Royce
+100M,B,2,1,-,0,,45865,"Emel, Hill",Royce
+100M,B,2,2,-,0,,45865,"Emel, Hill",Royce
+100M,B,4,1,kallat,2,,45865,"Emel, Hill",Royce
+100M,B,4,2,-,0,,45865,"Emel, Hill",Royce
+100M,FBMH,2,1,-,0,,45865,"Emel, Hill",Royce
+100M,FBMH,2,2,-,0,,45865,"Emel, Hill",Royce
+100U,BMH,1,1,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,BMH,1,2,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,BMH,3,1,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,BMH,3,2,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,BM,1,1,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,BM,1,2,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,BM,3,1,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,BM,3,2,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,MH,1,1,kallat,1,,45854,"Emel, Croswell, Long",Royce
+100U,MH,1,2,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,MH,3,1,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,MH,3,2,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,M,1,1,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,M,1,2,-,0,,45854,"Emel, Croswell, Long",Royce
+100U,M,3,1,kallat,2,,45854,"Emel, Croswell, Long",Royce
+100U,M,3,2,-,0,,45854,"Emel, Croswell, Long",Royce
+100M,H,1,1,kallat,17,,45854,"Emel, Croswell, Long",Royce
+100M,H,1,2,kallat,22,,45854,"Emel, Croswell, Long",Royce
+100M,H,1,2,vacspp,25,,45854,"Emel, Croswell, Long",Royce
+100M,H,3,1,kallat,13,,45854,"Emel, Croswell, Long",Royce
+100M,H,3,2,kallat,15,,45854,"Emel, Croswell, Long",Royce
+100M,C,1,1,sasalb,3,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,C,1,2,kallat,5,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,C,3,1,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,C,3,2,sasalb,1,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,FH,1,1,sasalb,1,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,FH,1,2,sasalb,4,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,FH,3,1,sasalb,4,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,FH,3,1,kallat,3,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,FH,3,1,vacspp,8,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,FH,3,2,sasalb,4,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,BMH,1,1,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,BMH,1,2,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,BMH,3,1,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,BMH,3,2,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,MH,1,1,sasalb,1,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,MH,1,2,kallat,1,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,MH,3,1,sasalb,1,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,MH,3,2,sasalb,1,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,M,1,1,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,M,1,2,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,M,3,1,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,M,3,2,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,FMH,1,1,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,FMH,1,2,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,FMH,3,1,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100M,FMH,3,2,-,0,,45855,"Croswell, Emel, Hill, Long, Torrey",Royce
+100U,BM,2,1,kallat,6,,45854,"Emel, Long, Croswell",Royce
+100U,BM,2,2,kallat,3,,45854,"Emel, Long, Croswell",Royce
+100U,BM,4,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100U,BM,4,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100U,MH,2,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100U,MH,2,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100U,MH,4,1,kallat,5,,45854,"Emel, Long, Croswell",Royce
+100U,MH,4,2,kallat,3,,45854,"Emel, Long, Croswell",Royce
+100U,M,2,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100U,M,2,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100U,M,4,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100U,M,4,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,H,2,1,kallat,9,,45854,"Emel, Long, Croswell",Royce
+100M,H,2,1,vacspp,4,,45854,"Emel, Long, Croswell",Royce
+100M,H,2,2,kallat,8,,45854,"Emel, Long, Croswell",Royce
+100M,H,4,1,kallat,24,,45854,"Emel, Long, Croswell",Royce
+100M,H,4,1,vacspp,9,,45854,"Emel, Long, Croswell",Royce
+100M,H,4,2,kallat,20,,45854,"Emel, Long, Croswell",Royce
+100M,H,4,2,vacspp,1,,45854,"Emel, Long, Croswell",Royce
+100M,C,2,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,C,2,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,C,4,1,kallat,4,,45854,"Emel, Long, Croswell",Royce
+100M,C,4,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,FH,2,1,sasalb,10,,45854,"Emel, Long, Croswell",Royce
+100M,FH,2,1,kallat,33,,45854,"Emel, Long, Croswell",Royce
+100M,FH,2,1,vacspp,5,,45854,"Emel, Long, Croswell",Royce
+100M,FH,2,2,sasalb,17,,45854,"Emel, Long, Croswell",Royce
+100M,FH,4,1,sasalb,1,,45854,"Emel, Long, Croswell",Royce
+100M,FH,4,1,vacspp,6,,45854,"Emel, Long, Croswell",Royce
+100M,FH,4,1,kallat,6,,45854,"Emel, Long, Croswell",Royce
+100M,FH,4,2,sasalb,3,,45854,"Emel, Long, Croswell",Royce
+100M,FH,4,2,kallat,9,,45854,"Emel, Long, Croswell",Royce
+100M,BMH,2,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,BMH,2,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,BMH,4,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,BMH,4,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,MH,2,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,MH,2,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,MH,4,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,MH,4,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,M,2,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,M,2,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,M,4,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,M,4,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,FMH,2,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,FMH,2,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,FMH,4,1,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,FMH,4,2,-,0,,45854,"Emel, Long, Croswell",Royce
+100M,FM,1,1,-,0,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FM,1,2,-,0,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FM,3,1,-,0,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FM,3,2,-,0,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBH,1,1,kallat,7,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBH,1,1,vacspp,4,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBH,1,2,kallat,5,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBH,1,2,sasalb,6,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBH,3,1,kallat,1,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBH,3,1,vacmem,7,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBH,3,1,vacspp,11,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBH,3,1,sasalb,1,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBH,3,2,sasalb,10,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBH,3,2,kallat,1,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FB,1,1,sasalb,4,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FB,1,1,kallat,1,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FB,1,2,sasalb,7,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FB,1,2,kallat,10,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FB,3,1,vacmem,2,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FB,3,1,vacspp,20,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FB,3,2,sasalb,3,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FB,3,2,kallat,5,,45861,"Emel, Hill, Knell, Long",Royce
+100M,BH,1,1,vacspp,1,,45861,"Emel, Hill, Knell, Long",Royce
+100M,BH,1,2,-,0,,45861,"Emel, Hill, Knell, Long",Royce
+100M,BH,3,1,kallat,3,,45861,"Emel, Hill, Knell, Long",Royce
+100M,BH,3,1,hambir,1,,45861,"Emel, Hill, Knell, Long",Royce
+100M,BH,3,2,-,0,,45861,"Emel, Hill, Knell, Long",Royce
+100M,B,1,1,vacmem,6,,45861,"Emel, Hill, Knell, Long",Royce
+100M,B,1,1,kallat,4,,45861,"Emel, Hill, Knell, Long",Royce
+100M,B,1,2,kallat,1,,45861,"Emel, Hill, Knell, Long",Royce
+100M,B,3,1,kallat,5,,45861,"Emel, Hill, Knell, Long",Royce
+100M,B,3,1,vacmem,2,,45861,"Emel, Hill, Knell, Long",Royce
+100M,B,3,2,-,0,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBMH,1,1,-,0,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBMH,1,2,-,0,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBMH,3,1,-,0,,45861,"Emel, Hill, Knell, Long",Royce
+100M,FBMH,3,2,-,0,,45861,"Emel, Hill, Knell, Long",Royce
+100U,FB,2,1,kallat,9,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FB,2,2,kallat,11,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FB,4,1,kallat,12,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FB,4,2,kallat,10,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBH,2,1,kallat,19,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBH,2,1,vacspp,8,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBH,2,2,kallat,7,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBH,2,2,vacspp,5,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBH,4,1,kallat,2,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBH,4,1,vacspp,16,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBH,4,2,kallat,5,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FH,2,1,kallat,18,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FH,2,1,vacspp,18,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FH,2,2,kallat,14,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FH,2,2,vacspp,6,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FH,4,1,kallat,9,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FH,4,1,vacspp,20,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FH,4,2,kallat,11,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,F,2,1,kallat,35,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,F,2,1,vacspp,6,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,F,2,2,kallat,24,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,F,2,2,vacspp,,"(species listed, but no #)",45848,"Crowsell, Long, Emel, Hill",Royce
+100U,F,4,1,kallat,48,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,F,4,1,vacspp,5,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,F,4,2,kallat,19,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FMH,2,1,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FMH,2,2,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FMH,4,1,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FMH,4,2,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FM,2,1,kallat,5,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FM,2,2,kallat,2,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBH,2,1,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBH,2,2,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBH,4,1,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBH,4,2,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBMH,2,1,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBMH,2,2,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBMH,4,1,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FBMH,4,2,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,BMH,2,1,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,BMH,2,2,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,BMH,4,1,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,BMH,4,2,-,0,,45848,"Crowsell, Long, Emel, Hill",Royce
+100U,FH,1,1,kallat,43,,45852,"Cody, Quentin",Royce
+100U,FH,1,1,vacspp,11,,45852,"Cody, Quentin",Royce
+100U,FH,1,2,kallat,14,,45852,"Cody, Quentin",Royce
+100U,FH,1,2,sasalb,1,,45852,"Cody, Quentin",Royce
+100U,FH,1,2,amespp,1,,45852,"Cody, Quentin",Royce
+100U,FH,3,1,kallat,3,,45852,"Cody, Quentin",Royce
+100U,FH,3,1,vacspp,8,,45852,"Cody, Quentin",Royce
+100U,FH,3,2,kallat,13,,45852,"Cody, Quentin",Royce
+100U,FH,3,2,vacspp,3,,45852,"Cody, Quentin",Royce
+100U,F,1,1,kallat,90,,45852,"Cody, Quentin",Royce
+100U,F,1,1,vacspp,4,,45852,"Cody, Quentin",Royce
+100U,F,1,2,kallat,26,(unclear on copy),45852,"Cody, Quentin",Royce
+100U,F,3,1,vacspp,13,,45852,"Cody, Quentin",Royce
+100U,F,3,1,kallat,47,(unclear on copy),45852,"Cody, Quentin",Royce
+100U,F,3,2,kallat,18,,45852,"Cody, Quentin",Royce
+100U,F,3,2,vacspp,5,,45852,"Cody, Quentin",Royce
+100U,FMH,1,1,-,0,,45852,"Cody, Quentin",Royce
+100U,FMH,1,2,-,0,,45852,"Cody, Quentin",Royce
+100U,FMH,3,1,-,0,,45852,"Cody, Quentin",Royce
+100U,FMH,3,2,-,0,,45852,"Cody, Quentin",Royce
+100U,???,1,1,kallat,3,(no plot given),45852,"Cody, Quentin",Royce
+100U,???,1,2,-,0,(no plot given),45852,"Cody, Quentin",Royce
+100U,???,3,1,-,0,(no plot given),45852,"Cody, Quentin",Royce
+100U,???,3,2,-,0,(no plot given),45852,"Cody, Quentin",Royce
+100U,FBM,1,1,-,0,,45852,"Cody, Quentin",Royce
+100U,FBM,1,2,-,0,,45852,"Cody, Quentin",Royce
+100U,FBM,3,1,-,0,,45852,"Cody, Quentin",Royce
+100U,FBM,3,2,-,0,,45852,"Cody, Quentin",Royce
+100U,FBMH,1,1,-,0,,45852,"Cody, Quentin",Royce
+100U,FBMH,1,2,-,0,,45852,"Cody, Quentin",Royce
+100U,FBMH,3,1,kallat,2,,45852,"Cody, Quentin",Royce
+100U,FBMH,3,2,-,0,,45852,"Cody, Quentin",Royce
+100U,H,1,1,kallat,46,,45847,"Quentin, Cody",Royce
+100U,H,1,2,kallat,17,,45847,"Quentin, Cody",Royce
+100U,H,3,1,kallat,28,,45847,"Quentin, Cody",Royce
+100U,H,3,1,vacspp,9,,45847,"Quentin, Cody",Royce
+100U,H,3,2,kallat,9,,45847,"Quentin, Cody",Royce
+100U,H,3,2,vacspp,9,,45847,"Quentin, Cody",Royce
+100U,BH,1,1,kallat,9,,45847,"Quentin, Cody",Royce
+100U,BH,1,1,vacspp,1,,45847,"Quentin, Cody",Royce
+100U,BH,1,2,kallat,10,,45847,"Quentin, Cody",Royce
+100U,BH,3,1,kallat,24,,45847,"Quentin, Cody",Royce
+100U,BH,3,2,kallat,25,,45847,"Quentin, Cody",Royce
+100U,B,1,1,kallat,32,,45847,"Quentin, Cody",Royce
+100U,B,1,2,kallat,11,,45847,"Quentin, Cody",Royce
+100U,B,3,1,kallat,18,,45847,"Quentin, Cody",Royce
+100U,B,3,2,kallat,12,,45847,"Quentin, Cody",Royce
+100U,FB,1,1,kallat,20,,45847,"Quentin, Cody",Royce
+100U,FB,1,2,kallat,3,,45847,"Quentin, Cody",Royce
+100U,FB,3,1,vacspp,9,,45847,"Quentin, Cody",Royce
+100U,FB,3,1,kallat,9,,45847,"Quentin, Cody",Royce
+100U,FB,3,2,-,0,,45847,"Quentin, Cody",Royce
+100U,FBH,1,1,kallat,5,,45847,"Quentin, Cody",Royce
+100U,FBH,1,1,vacspp,20,,45847,"Quentin, Cody",Royce
+100U,FBH,1,2,kallat,6,,45847,"Quentin, Cody",Royce
+100U,FBH,1,2,vacspp,,"(species listed, but no #)",45847,"Quentin, Cody",Royce
+100U,FBH,3,1,kallat,4,,45847,"Quentin, Cody",Royce
+100U,FBH,3,1,vacspp,44,,45847,"Quentin, Cody",Royce
+100U,FBH,3,2,kallat,3,,45847,"Quentin, Cody",Royce
+100U,C,1,1,kallat,26,,45845,"Croswell, Emel, Hill",Royce
+100U,C,1,2,kallat,10,,45845,"Croswell, Emel, Hill",Royce
+100U,C,2,1,kallat,22,,45845,"Croswell, Emel, Hill",Royce
+100U,C,2,2,kallat,13,,45845,"Croswell, Emel, Hill",Royce
+100U,C,3,1,kallat,8,,45845,"Croswell, Emel, Hill",Royce
+100U,C,3,2,kallat,3,,45845,"Croswell, Emel, Hill",Royce
+100U,C,4,1,kallat,19,,45845,"Croswell, Emel, Hill",Royce
+100U,C,4,2,kallat,3,,45845,"Croswell, Emel, Hill",Royce
+100U,H,2,1,kallat,22,(2 H Transect 2 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,H,2,2,kallat,16,(2 H Transect 2 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,H,2,1,vacspp,23,(2 H Transect 2 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,H,2,2,vacspp,1,(2 H Transect 2 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,H,4,1,kallat,29,,45845,"Croswell, Emel, Hill",Royce
+100U,H,4,2,kallat,10,,45845,"Croswell, Emel, Hill",Royce
+100U,BH,2,1,kallat,42,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,2,2,kallat,21,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,2,2,querub,1,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,4,1,kallat,16,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,4,2,kallat,23,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,4,2,vacspp,3,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,4,2,amespp,2,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,2,1,kallat,19,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,2,1,vacspp,17,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,2,2,kallat,16,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,2,2,vacspp,4,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,4,1,kallat,27,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+100U,BH,4,2,kallat,4,(2 BH Transect 2/4 Listed),45845,"Croswell, Emel, Hill",Royce
+75U,BMH,1,1,-,0,,45835,Cody,Royce
+75U,BMH,1,2,-,0,,45835,Cody,Royce
+75U,BMH,2,1,-,0,,45835,Cody,Royce
+75U,BMH,2,2,-,0,,45835,Cody,Royce
+75U,BMH,3,1,-,0,,45835,Cody,Royce
+75U,BMH,3,2,-,0,,45835,Cody,Royce
+75U,BMH,4,1,-,0,,45835,Cody,Royce
+75U,BMH,4,2,-,0,,45835,Cody,Royce
+75U,BM,1,1,-,0,,45835,Cody,Royce
+75U,BM,1,2,-,0,,45835,Cody,Royce
+75U,BM,2,1,kallat,2,,45835,Cody,Royce
+75U,BM,2,2,-,0,,45835,Cody,Royce
+75U,BM,3,1,kallat,3,,45835,Cody,Royce
+75U,BM,3,2,-,0,,45835,Cody,Royce
+75U,BM,4,1,-,0,,45835,Cody,Royce
+75U,BM,4,2,-,0,,45835,Cody,Royce
+75U,B,1,1,kallat,33,,45835,Cody,Royce
+75U,B,1,2,kallat,13,,45835,Cody,Royce
+75U,B,3,1,kallat,14,back to hout? (cant tell),45835,Cody,Royce
+75U,B,3,2,kallat,20,,45835,Cody,Royce
+75U,FBH,1,1,kallat,17,,45835,Cody,Royce
+75U,FBH,1,2,kallat,16,,45835,Cody,Royce
+75U,FBH,3,1,kallat,15,,45835,Cody,Royce
+75U,FBH,3,2,kallat,17,,45835,Cody,Royce
+75U,FB,1,1,kallat,12,,45838,"Cody, Morgan",Royce
+75U,FB,1,2,kallat,6,,45838,"Cody, Morgan",Royce
+75U,FB,3,1,kallat,15,,45838,"Cody, Morgan",Royce
+75U,FB,3,2,kallat,6,,45838,"Cody, Morgan",Royce
+75U,M,2,1,-,0,,45838,"Cody, Morgan",Royce
+75U,M,2,2,-,0,,45838,"Cody, Morgan",Royce
+75U,M,4,1,kallat,5,,45838,"Cody, Morgan",Royce
+75U,M,4,2,-,0,,45838,"Cody, Morgan",Royce
+75U,MH,2,1,kallat,3,,45838,"Cody, Morgan",Royce
+75U,MH,2,2,kallat,2,,45838,"Cody, Morgan",Royce
+75U,MH,2,2,sasalb,1,,45838,"Cody, Morgan",Royce
+75U,MH,4,1,-,0,,45838,"Cody, Morgan",Royce
+75U,MH,4,2,-,0,,45838,"Cody, Morgan",Royce
+75U,FM,2,1,-,0,,45838,"Cody, Morgan",Royce
+75U,FM,2,2,-,0,,45838,"Cody, Morgan",Royce
+75U,FM,4,1,nyssyl,1,,45838,"Cody, Morgan",Royce
+75U,FM,4,2,-,0,,45838,"Cody, Morgan",Royce
+75U,FMH,2,1,kallat,10,,45838,"Cody, Morgan",Royce
+75U,FMH,2,2,-,0,,45838,"Cody, Morgan",Royce
+75U,FMH,4,1,-,0,,45838,"Cody, Morgan",Royce
+75U,FMH,4,2,-,0,,45838,"Cody, Morgan",Royce
+75U,FBMH,2,1,-,0,,45838,"Cody, Morgan",Royce
+75U,FBMH,2,2,-,0,,45838,"Cody, Morgan",Royce
+75U,FBMH,4,1,-,0,,45838,"Cody, Morgan",Royce
+75U,FBMH,4,2,-,0,,45838,"Cody, Morgan",Royce
+75U,FBM,2,1,-,0,,45839,"Morgan, Levi",Royce
+75U,FBM,2,2,-,0,,45839,"Morgan, Levi",Royce
+75U,FBM,4,1,-,0,,45839,"Morgan, Levi",Royce
+75U,FBM,4,2,-,0,,45839,"Morgan, Levi",Royce
+75U,BH,1,1,kallat,34,,45839,"Morgan, Levi",Royce
+75U,BH,1,2,kallat,5,,45839,"Morgan, Levi",Royce
+75U,BH,3,1,kallat,16,,45839,"Morgan, Levi",Royce
+75U,BH,3,2,kallat,5,,45839,"Morgan, Levi",Royce
+75U,C,1,1,kallat,18,,45839,"Morgan, Levi",Royce
+75U,C,1,1,vacspp,2,,45839,"Morgan, Levi",Royce
+75U,C,1,2,kallat,8,,45839,"Morgan, Levi",Royce
+75U,C,3,1,kallat,14,,45839,"Morgan, Levi",Royce
+75U,C,3,2,kallat,9(?),(weird notation),45839,"Morgan, Levi",Royce
+75U,FH,1,1,kallat,1,,45839,"Morgan, Levi",Royce
+75U,FH,1,2,kallat,17,,45839,"Morgan, Levi",Royce
+75U,FH,3,1,kallat,18,,45839,"Morgan, Levi",Royce
+75U,FH,3,2,kallat,19,,45839,"Morgan, Levi",Royce
+75U,F,1,1,kallat,17,,45839,"Morgan, Levi",Royce
+75U,F,1,2,kallat,9,,45839,"Morgan, Levi",Royce
+75U,F,3,1,kallat,18,,45839,"Morgan, Levi",Royce
+75U,F,3,2,kallat,15,,45839,"Morgan, Levi",Royce
+75U,H,1,1,kallat,20,,45839,"Morgan, Levi",Royce
+75U,H,1,2,kallat,7,,45839,"Morgan, Levi",Royce
+75U,H,3,1,kallat,8,,45839,"Morgan, Levi",Royce
+75U,H,3,2,kallat,8,,45839,"Morgan, Levi",Royce
+75U,H,3,2,betapp,1,,45839,"Morgan, Levi",Royce
+75U,FBM,1,1,-,0,,45839,"Croswell, Long, Morgan",Royce
+75U,FBM,1,2,-,0,,45839,"Croswell, Long, Morgan",Royce
+75U,FBM,3,1,-,0,,45839,"Croswell, Long, Morgan",Royce
+75U,FBM,3,2,kallat,1,,45839,"Croswell, Long, Morgan",Royce
+75U,BH,2,1,kallat,21,,45839,"Croswell, Long, Morgan",Royce
+75U,BH,2,2,kallat,8,,45839,"Croswell, Long, Morgan",Royce
+75U,BH,4,1,kallat,39,,45839,"Croswell, Long, Morgan",Royce
+75U,BH,4,2,kallat,24,,45839,"Croswell, Long, Morgan",Royce
+75U,C,2,1,kallat,14,,45839,"Croswell, Long, Morgan",Royce
+75U,C,2,1,vacspp,2,,45839,"Croswell, Long, Morgan",Royce
+75U,C,2,2,kallat,12,,45839,"Croswell, Long, Morgan",Royce
+75U,C,2,2,amespp,1,,45839,"Croswell, Long, Morgan",Royce
+75U,C,4,1,kallat,29,,45839,"Croswell, Long, Morgan",Royce
+75U,C,4,2,kallat,2,,45839,"Croswell, Long, Morgan",Royce
+75U,C,4,2,amespp,1,,45839,"Croswell, Long, Morgan",Royce
+75U,FH,2,1,kallat,21,,45839,"Croswell, Long, Morgan",Royce
+75U,FH,2,2,kallat,11,,45839,"Croswell, Long, Morgan",Royce
+75U,FH,4,1,kallat,24,,45839,"Croswell, Long, Morgan",Royce
+75U,FH,4,2,kallat,8,,45839,"Croswell, Long, Morgan",Royce
+75U,F,2,1,kallat,25,,45839,"Croswell, Long, Morgan",Royce
+75U,F,2,2,kallat,10,,45839,"Croswell, Long, Morgan",Royce
+75U,F,4,1,kallat,14,,45839,"Croswell, Long, Morgan",Royce
+75U,F,4,2,kallat,9,,45839,"Croswell, Long, Morgan",Royce
+75U,H,2,1,kallat,8,,45839,"Croswell, Long, Morgan",Royce
+75U,H,2,2,kallat,3,,45839,"Croswell, Long, Morgan",Royce
+75U,H,4,1,kallat,8,,45839,"Croswell, Long, Morgan",Royce
+75U,H,4,1,vacspp,1,,45839,"Croswell, Long, Morgan",Royce
+75U,H,4,2,kallat,4,,45839,"Croswell, Long, Morgan",Royce
+75M,FMH,2,1,sasalb,2,,45834,"Croswell, Knapp",Royce
+75M,FMH,2,2,-,0,,45834,"Croswell, Knapp",Royce
+75M,FMH,4,1,sasalb,1,,45834,"Croswell, Knapp",Royce
+75M,FMH,4,2,-,0,,45834,"Croswell, Knapp",Royce
+75M,FM,2,1,-,0,,45834,"Croswell, Knapp",Royce
+75M,FM,2,2,-,0,,45834,"Croswell, Knapp",Royce
+75M,FM,4,1,-,0,,45834,"Croswell, Knapp",Royce
+75M,FM,4,2,sasalb,1,,45834,"Croswell, Knapp",Royce
+75M,M,2,1,vacspp,1,,45834,"Croswell, Knapp",Royce
+75M,M,2,2,-,0,,45834,"Croswell, Knapp",Royce
+75M,M,4,1,-,0,,45834,"Croswell, Knapp",Royce
+75M,M,4,2,-,0,,45834,"Croswell, Knapp",Royce
+75M,MH,2,1,-,0,,45834,"Croswell, Knapp",Royce
+75M,MH,2,2,-,0,,45834,"Croswell, Knapp",Royce
+75M,MH,4,1,-,0,,45834,"Croswell, Knapp",Royce
+75M,MH,4,2,-,0,,45834,"Croswell, Knapp",Royce
+75U,B,2,1,kallat,23,,45834,"Croswell, Knapp",Royce
+75U,B,2,2,kallat,20,,45834,"Croswell, Knapp",Royce
+75U,B,2,2,querub,2,,45834,"Croswell, Knapp",Royce
+75U,B,4,1,kallat,23,,45834,"Croswell, Knapp",Royce
+75U,B,4,2,kallat,24,,45834,"Croswell, Knapp",Royce
+75U,FBH,2,1,kallat,28,,45834,"Croswell, Knapp",Royce
+75U,FBH,2,2,kallat,10,,45834,"Croswell, Knapp",Royce
+75U,FBH,4,1,kallat,14,,45834,"Croswell, Knapp",Royce
+75U,FBH,4,2,kallat,10,,45834,"Croswell, Knapp",Royce
+75U,FB,2,1,kallat,11,,45828,"Croswell, Long, Silonskis",Royce
+75U,FB,2,2,kallat,7,,45828,"Croswell, Long, Silonskis",Royce
+75U,FB,4,1,kallat,18,,45828,"Croswell, Long, Silonskis",Royce
+75U,FB,4,2,kallat,14,,45828,"Croswell, Long, Silonskis",Royce
+75U,M,1,1,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,M,1,2,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,M,3,1,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,M,3,2,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,MH,1,1,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,MH,1,2,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,MH,3,1,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,MH,3,2,hamvir,1,,45828,"Croswell, Long, Silonskis",Royce
+75U,FM,1,1,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,FM,1,2,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,FM,3,1,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,FM,3,2,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,FMH,1,1,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,FMH,1,2,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,FMH,3,1,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,FMH,3,2,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,FBMH,1,1,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,FBMH,1,2,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,FBMH,3,1,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75U,FBMH,3,2,-,0,,45828,"Croswell, Long, Silonskis",Royce
+75M,BM,1,1,sasalb,1,,45834,"Cody, Morgan",Royce
+75M,BM,1,2,-,0,,45834,"Cody, Morgan",Royce
+75M,BM,3,1,-,0,,45834,"Cody, Morgan",Royce
+75M,BM,3,2,-,0,,45834,"Cody, Morgan",Royce
+75M,FBM,1,1,-,0,,45834,"Cody, Morgan",Royce
+75M,FBM,1,2,kallat,1,,45834,"Cody, Morgan",Royce
+75M,FBM,3,1,-,0,,45834,"Cody, Morgan",Royce
+75M,FBM,3,2,-,0,,45834,"Cody, Morgan",Royce
+75M,FBMH,1,1,-,0,,45834,"Cody, Morgan",Royce
+75M,FBMH,1,2,-,0,,45834,"Cody, Morgan",Royce
+75M,FBMH,3,1,vacspp,6,,45834,"Cody, Morgan",Royce
+75M,FBMH,3,2,-,0,,45834,"Cody, Morgan",Royce
+75M,FMH,1,1,-,0,,45834,"Cody, Morgan",Royce
+75M,FMH,1,2,-,0,,45834,"Cody, Morgan",Royce
+75M,FMH,3,1,-,0,,45834,"Cody, Morgan",Royce
+75M,FMH,3,2,-,0,,45834,"Cody, Morgan",Royce
+75M,FM,1,1,-,0,,45834,"Cody, Morgan",Royce
+75M,FM,1,2,-,0,,45834,"Cody, Morgan",Royce
+75M,FM,3,1,-,0,,45834,"Cody, Morgan",Royce
+75M,FM,3,2,-,0,,45834,"Cody, Morgan",Royce
+75M,M,1,1,kallat,2,(2 M Transect 1/3 Listed),45834,"Cody, Morgan",Royce
+75M,M,1,2,-,0,(2 M Transect 1/3 Listed),45834,"Cody, Morgan",Royce
+75M,M,3,1,-,0,(2 M Transect 1/3 Listed),45834,"Cody, Morgan",Royce
+75M,M,3,2,kallat,1,(2 M Transect 1/3 Listed),45834,"Cody, Morgan",Royce
+75M,M,1,1,-,0,(2 M Transect 1/3 Listed),45834,"Cody, Morgan",Royce
+75M,M,1,2,-,0,(2 M Transect 1/3 Listed),45834,"Cody, Morgan",Royce
+75M,M,3,1,-,0,(2 M Transect 1/3 Listed),45834,"Cody, Morgan",Royce
+75M,M,3,2,-,0,(2 M Transect 1/3 Listed),45834,"Cody, Morgan",Royce
+75M,BH,1,1,kallat,4,,45833,"Morgan, Cody",Royce
+75M,BH,1,2,sasalb,4,,45833,"Morgan, Cody",Royce
+75M,BH,3,1,kallat,7,,45833,"Morgan, Cody",Royce
+75M,BH,3,1,quemon,4,,45833,"Morgan, Cody",Royce
+75M,BH,3,2,-,0,,45833,"Morgan, Cody",Royce
+75M,FBH,1,1,kallat,11,,45833,"Morgan, Cody",Royce
+75M,FBH,1,1,vacspp,4,,45833,"Morgan, Cody",Royce
+75M,FBH,1,2,kallat,7,,45833,"Morgan, Cody",Royce
+75M,FBH,1,2,sasalb,4,,45833,"Morgan, Cody",Royce
+75M,FBH,3,1,kallat,3,,45833,"Morgan, Cody",Royce
+75M,FBH,3,1,vacspp,2,,45833,"Morgan, Cody",Royce
+75M,FBH,3,2,-,0,,45833,"Morgan, Cody",Royce
+75M,FH,1,1,kallat,6,,45833,"Morgan, Cody",Royce
+75M,FH,1,2,kallat,3,,45833,"Morgan, Cody",Royce
+75M,FH,3,1,sasalb,8,,45833,"Morgan, Cody",Royce
+75M,FH,3,1,kallat,3,,45833,"Morgan, Cody",Royce
+75M,FH,3,1,vacspp,3,,45833,"Morgan, Cody",Royce
+75M,FH,3,2,sasalb,7,,45833,"Morgan, Cody",Royce
+75M,FH,3,2,kallat,4,,45833,"Morgan, Cody",Royce
+75M,B,1,1,vacspp,1,,45833,"Morgan, Cody",Royce
+75M,B,1,2,kallat,3,,45833,"Morgan, Cody",Royce
+75M,B,1,2,sasalb,1,,45833,"Morgan, Cody",Royce
+75M,B,3,1,kallat,13,,45833,"Morgan, Cody",Royce
+75M,B,3,1,sasalb,4,,45833,"Morgan, Cody",Royce
+75M,B,3,2,kallat,5,,45833,"Morgan, Cody",Royce
+75M,F,1,1,kallat,10,,45833,"Morgan, Cody",Royce
+75M,F,1,2,kallat,5,,45833,"Morgan, Cody",Royce
+75M,F,3,1,kallat,5,,45833,"Morgan, Cody",Royce
+75M,F,3,2,-,0,,45833,"Morgan, Cody",Royce
+75M,BMH,1,1,sasalb,1,,45833,"Morgan, Cody",Royce
+75M,BMH,1,2,pinalb,1,,45833,"Morgan, Cody",Royce
+75M,BMH,3,1,-,0,,45833,"Morgan, Cody",Royce
+75M,BMH,3,2,-,0,,45833,"Morgan, Cody",Royce
+75M,B,2,1,kallat,14,,45833,"Croswell, Knapp",Royce
+75M,B,2,2,-,0,,45833,"Croswell, Knapp",Royce
+75M,B,4,1,vacspp,3,,45833,"Croswell, Knapp",Royce
+75M,B,4,1,kallat,2,,45833,"Croswell, Knapp",Royce
+75M,B,4,2,sasalb,1,,45833,"Croswell, Knapp",Royce
+75M,B,4,2,kallat,1,,45833,"Croswell, Knapp",Royce
+75M,F,2,1,kallat,7,,45833,"Croswell, Knapp",Royce
+75M,F,2,1,ame,1,,45833,"Croswell, Knapp",Royce
+75M,F,2,2,kallat,25,,45833,"Croswell, Knapp",Royce
+75M,F,4,1,kallat,4,,45833,"Croswell, Knapp",Royce
+75M,F,4,2,-,0,,45833,"Croswell, Knapp",Royce
+75M,BMH,2,1,-,0,,45833,"Croswell, Knapp",Royce
+75M,BMH,2,2,-,0,,45833,"Croswell, Knapp",Royce
+75M,BMH,4,1,vacspp,1,,45833,"Croswell, Knapp",Royce
+75M,BMH,4,1,kallat,2,,45833,"Croswell, Knapp",Royce
+75M,BMH,4,2,-,0,,45833,"Croswell, Knapp",Royce
+75M,BM,2,1,-,0,,45833,"Croswell, Knapp",Royce
+75M,BM,2,2,-,0,,45833,"Croswell, Knapp",Royce
+75M,BM,4,1,-,0,,45833,"Croswell, Knapp",Royce
+75M,BM,4,2,-,0,,45833,"Croswell, Knapp",Royce
+75M,FBM,2,1,-,0,,45833,"Croswell, Knapp",Royce
+75M,FBM,2,2,-,0,,45833,"Croswell, Knapp",Royce
+75M,FBM,4,1,-,0,,45833,"Croswell, Knapp",Royce
+75M,FBM,4,2,-,0,,45833,"Croswell, Knapp",Royce
+75M,FBMH,2,1,-,0,,45833,"Croswell, Knapp",Royce
+75M,FBMH,2,2,-,0,,45833,"Croswell, Knapp",Royce
+75M,FBMH,4,1,-,0,,45833,"Croswell, Knapp",Royce
+75M,FBMH,4,2,-,0,,45833,"Croswell, Knapp",Royce
+33U,M,2,1,-,0,,45827,"Croswell, Long",Royce
+33U,M,2,2,-,0,,45827,"Croswell, Long",Royce
+33U,M,4,1,-,0,,45827,"Croswell, Long",Royce
+33U,M,4,2,-,0,,45827,"Croswell, Long",Royce
+75M,C,2,1,kallat,13,,45827,"Croswell, Long",Royce
+75M,C,2,2,kallat,11,,45827,"Croswell, Long",Royce
+75M,C,4,1,kallat,3,,45827,"Croswell, Long",Royce
+75M,C,4,2,-,0,,45827,"Croswell, Long",Royce
+75M,FB,2,1,gayspp,9,,45827,"Croswell, Long",Royce
+75M,FB,2,1,kallat,9,,45827,"Croswell, Long",Royce
+75M,FB,2,1,queili,2,,45827,"Croswell, Long",Royce
+75M,FB,2,2,kallat,11,,45827,"Croswell, Long",Royce
+75M,FB,4,1,kallat,11,,45827,"Croswell, Long",Royce
+75M,FB,4,1,sasalb,4,,45827,"Croswell, Long",Royce
+75M,FB,4,1,gayspp,4,,45827,"Croswell, Long",Royce
+75M,FB,4,2,kallat,14,,45827,"Croswell, Long",Royce
+75M,FB,4,2,sasalb,2,,45827,"Croswell, Long",Royce
+75M,BH,2,1,kallat,7,,45827,"Croswell, Long",Royce
+75M,BH,2,2,kallat,4,,45827,"Croswell, Long",Royce
+75M,BH,4,1,sasalb,1,,45827,"Croswell, Long",Royce
+75M,BH,4,2,-,0,,45827,"Croswell, Long",Royce
+75M,FBH,2,1,sasalb,1,,45827,"Croswell, Long",Royce
+75M,FBH,2,1,kallat,9,,45827,"Croswell, Long",Royce
+75M,FBH,2,2,kallat,6,,45827,"Croswell, Long",Royce
+75M,FBH,2,2,sasalb,2,,45827,"Croswell, Long",Royce
+75M,FBH,4,1,kallat,11,,45827,"Croswell, Long",Royce
+75M,FBH,4,1,sasalb,3,,45827,"Croswell, Long",Royce
+75M,FBH,4,2,kallat,10,,45827,"Croswell, Long",Royce
+75M,FH,2,1,sasalb,4,,45827,"Croswell, Long",Royce
+75M,FH,2,1,kallat,13,,45827,"Croswell, Long",Royce
+75M,FH,2,1,vacspp,1,,45827,"Croswell, Long",Royce
+75M,FH,2,2,sasalb,2,,45827,"Croswell, Long",Royce
+75M,FH,2,2,kallat,9,,45827,"Croswell, Long",Royce
+75M,FH,4,1,kallat,8,,45827,"Croswell, Long",Royce
+75M,FH,4,1,sasalb,1,,45827,"Croswell, Long",Royce
+75M,FH,4,2,kallat,7,,45827,"Croswell, Long",Royce
+33U,FM,1,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FM,1,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FM,3,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FM,3,2,kallat,1,,45826,"Croswell, Hill, Long",Royce
+33U,FM,4,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FM,4,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FMH,1,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FMH,1,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FMH,3,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FMH,3,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBMH,1,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBMH,1,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBMH,3,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBMH,3,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBM,1,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBM,1,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBM,3,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBM,3,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,BM,1,1,kallat,1,,45826,"Croswell, Hill, Long",Royce
+33U,BM,1,2,kallat,2,,45826,"Croswell, Hill, Long",Royce
+33U,BM,3,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,BM,3,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,BMH,1,1,kallat,5,,45826,"Croswell, Hill, Long",Royce
+33U,BMH,1,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,BMH,3,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,BMH,3,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FM,2,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FM,2,2,kallat,2,,45826,"Croswell, Hill, Long",Royce
+33U,FMH,2,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FMH,2,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FMH,4,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FMH,4,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBMH,2,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBMH,2,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBMH,4,1,kallat,3,,45826,"Croswell, Hill, Long",Royce
+33U,FBMH,4,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBM,2,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBM,2,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBM,4,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,FBM,4,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,BM,2,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,BM,2,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,BM,4,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,BM,4,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,BMH,2,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,BMH,2,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,MH,2,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,MH,2,2,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,MH,4,1,-,0,,45826,"Croswell, Hill, Long",Royce
+33U,MH,4,2,kallat,13,,45826,"Croswell, Hill, Long",Royce
+33U,B,2,1,amespp,1,(2 B Transect 2 Listed),45824,"Croswell, Long, Hill",Royce
+33U,B,2,1,vacspp,6,(2 B Transect 2 Listed),45824,"Croswell, Long, Hill",Royce
+33U,B,2,1,hamvir,1,(2 B Transect 2 Listed),45824,"Croswell, Long, Hill",Royce
+33U,B,2,2,-,0,(2 B Transect 2 Listed),45824,"Croswell, Long, Hill",Royce
+33U,B,4,1,kallat,7,,45824,"Croswell, Long, Hill",Royce
+33U,B,4,2,kallat,3,,45824,"Croswell, Long, Hill",Royce
+33U,FBH,2,1,vacspp,3,(2 FBH Transect 2 Listed),45824,"Croswell, Long, Hill",Royce
+33U,FBH,2,1,kallat,14,(2 FBH Transect 2 Listed),45824,"Croswell, Long, Hill",Royce
+33U,FBH,2,2,kallat,8,(2 FBH Transect 2 Listed),45824,"Croswell, Long, Hill",Royce
+33U,FBH,4,1,kallat,19,,45824,"Croswell, Long, Hill",Royce
+33U,FBH,4,2,kallat,11,,45824,"Croswell, Long, Hill",Royce
+33U,FB,1,1,kallat,18,(2 FB Transect 1 Listed),45824,"Croswell, Long, Hill",Royce
+33U,FB,1,1,hamvir,1,(2 FB Transect 1 Listed),45824,"Croswell, Long, Hill",Royce
+33U,FB,1,2,kallat,3,(2 FB Transect 1 Listed),45824,"Croswell, Long, Hill",Royce
+33U,FB,1,2,amespp,1,(2 FB Transect 1 Listed),45824,"Croswell, Long, Hill",Royce
+33U,FB,3,1,kallat,18,,45824,"Croswell, Long, Hill",Royce
+33U,FB,3,2,kallat,4,,45824,"Croswell, Long, Hill",Royce
+33M,BH,1,1,kallat,31,,45820,"Croswell, Emel, Long",Royce
+33M,BH,1,2,kallat,32,,45820,"Croswell, Emel, Long",Royce
+33M,BH,2,1,kallat,6,,45820,"Croswell, Emel, Long",Royce
+33M,BH,2,2,kallat,7,,45820,"Croswell, Emel, Long",Royce
+33M,BH,3,1,kallat,14,,45820,"Croswell, Emel, Long",Royce
+33M,BH,3,1,amespp,1,,45820,"Croswell, Emel, Long",Royce
+33M,BH,3,2,kallat,10,,45820,"Croswell, Emel, Long",Royce
+33M,BH,4,1,kallat,16,,45820,"Croswell, Emel, Long",Royce
+33M,BH,4,1,hamvir,1,,45820,"Croswell, Emel, Long",Royce
+33M,BH,4,1,vacspp,1,,45820,"Croswell, Emel, Long",Royce
+33M,BH,4,2,kallat,8,,45820,"Croswell, Emel, Long",Royce
+33M,B,1,1,kallat,3,,45820,"Croswell, Emel, Long",Royce
+33M,B,1,2,kallat,23,,45820,"Croswell, Emel, Long",Royce
+33M,B,3,1,kallat,12,,45820,"Croswell, Emel, Long",Royce
+33M,B,3,2,-,0,,45820,"Croswell, Emel, Long",Royce
+33M,FBH,1,1,kallat,10,,45820,"Croswell, Emel, Long",Royce
+33M,FBH,1,2,kallat,5,,45820,"Croswell, Emel, Long",Royce
+33M,FBH,3,1,kallat,26,,45820,"Croswell, Emel, Long",Royce
+33M,FBH,3,2,kallat,17,,45820,"Croswell, Emel, Long",Royce
+33M,FB,2,1,kallat,4,,45820,"Croswell, Emel, Long",Royce
+33M,FB,2,2,kallat,2,,45820,"Croswell, Emel, Long",Royce
+33M,FB,4,1,kallat,14,,45820,"Croswell, Emel, Long",Royce
+33M,FB,4,2,-,0,,45820,"Croswell, Emel, Long",Royce
+33M,M,1,1,kallat,4,,45812,"Emel, Croswell, Knapp",Royce
+33M,M,1,2,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,M,2,1,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,M,2,2,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,M,3,1,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,M,3,2,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,M,4,1,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,M,4,2,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,F,1,1,kallat,22,,45812,"Emel, Croswell, Knapp",Royce
+33M,F,1,2,kallat,16,,45812,"Emel, Croswell, Knapp",Royce
+33M,F,2,1,kallat,32,,45812,"Emel, Croswell, Knapp",Royce
+33M,F,2,1,vacspp,13,,45812,"Emel, Croswell, Knapp",Royce
+33M,F,2,2,kallat,27,,45812,"Emel, Croswell, Knapp",Royce
+33M,F,2,2,sasalb,1,,45812,"Emel, Croswell, Knapp",Royce
+33M,F,3,1,kallat,26,,45812,"Emel, Croswell, Knapp",Royce
+33M,F,3,2,kallat,31,,45812,"Emel, Croswell, Knapp",Royce
+33M,F,4,1,kallat,40,,45812,"Emel, Croswell, Knapp",Royce
+33M,F,4,2,kallat,14,,45812,"Emel, Croswell, Knapp",Royce
+33M,FM,1,1,kallat,4,,45812,"Emel, Croswell, Knapp",Royce
+33M,FM,1,1,vacspp,3,,45812,"Emel, Croswell, Knapp",Royce
+33M,FM,1,1,hamvir,1,,45812,"Emel, Croswell, Knapp",Royce
+33M,FM,1,2,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,FM,2,1,kallat,1,,45812,"Emel, Croswell, Knapp",Royce
+33M,FM,2,2,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,FM,3,1,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,FM,3,2,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,FM,4,1,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,FM,4,2,-,0,,45812,"Emel, Croswell, Knapp",Royce
+33M,FMH,1,1,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,FMH,1,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,FMH,2,1,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,FMH,2,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,FMH,3,1,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,FMH,3,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,FMH,4,1,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,FMH,4,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,MH,1,1,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,MH,1,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,MH,2,1,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,MH,2,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,MH,3,1,hamver,1,,45814,"Croswell, Long, Knapp",Royce
+33M,MH,3,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,MH,4,1,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,MH,4,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,BMH,1,1,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,BMH,1,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,BMH,2,1,kallat,4,,45814,"Croswell, Long, Knapp",Royce
+33M,BMH,2,2,hamvir,22,,45814,"Croswell, Long, Knapp",Royce
+33M,BMH,3,1,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,BMH,3,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,BMH,4,1,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,BMH,4,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,FBMH,1,1,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,FBMH,1,2,-,0,,45814,"Croswell, Long, Knapp",Royce
+33M,FBMH,2,1,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FBMH,2,2,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FBMH,3,1,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FBMH,3,2,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FBMH,4,1,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FBMH,4,2,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FMB,1,1,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FMB,1,2,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FMB,2,1,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FMB,2,2,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FMB,3,1,6,,(not really sure abt these),45818,"Emel, Long, Croswell",Royce
+33M,FMB,3,2,3,,(not really sure abt these),45818,"Emel, Long, Croswell",Royce
+33M,FMB,4,1,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FMB,4,2,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,BM,1,1,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,BM,1,2,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,BM,2,1,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,BM,2,2,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,BM,3,1,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,BM,3,2,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,BM,4,1,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,BM,4,2,-,0,,45818,"Emel, Long, Croswell",Royce
+33M,FH,1,1,kallat,5,,45819,"Croswell, Long, Emel",Royce
+33M,FH,1,2,kallat,6,,45819,"Croswell, Long, Emel",Royce
+33M,FH,2,1,vacspp,14,,45819,"Croswell, Long, Emel",Royce
+33M,FH,2,1,kallat,11,,45819,"Croswell, Long, Emel",Royce
+33M,FH,2,2,kallat,11,,45819,"Croswell, Long, Emel",Royce
+33M,FH,2,2,amespp,1,,45819,"Croswell, Long, Emel",Royce
+33M,FH,2,2,acerub,1,,45819,"Croswell, Long, Emel",Royce
+33M,FH,3,1,kallat,5,,45819,"Croswell, Long, Emel",Royce
+33M,FH,3,2,kallat,3,,45819,"Croswell, Long, Emel",Royce
+33M,FH,4,1,kallat,16,,45819,"Croswell, Long, Emel",Royce
+33M,FH,4,1,vacspp,7,,45819,"Croswell, Long, Emel",Royce
+33M,FH,4,2,kallat,7,,45819,"Croswell, Long, Emel",Royce
+33M,H,1,1,kallat,2,,45819,"Croswell, Long, Emel",Royce
+33M,H,1,1,vacspp,4,,45819,"Croswell, Long, Emel",Royce
+33M,H,1,2,kallat,14,,45819,"Croswell, Long, Emel",Royce
+33M,H,2,1,kallat,10,,45819,"Croswell, Long, Emel",Royce
+33M,H,2,1,vacspp,8,,45819,"Croswell, Long, Emel",Royce
+33M,H,2,2,kallat,10,,45819,"Croswell, Long, Emel",Royce
+33M,H,2,2,sasalb,1,,45819,"Croswell, Long, Emel",Royce
+33M,H,3,1,vacspp,1,,45819,"Croswell, Long, Emel",Royce
+33M,H,3,1,kallat,9,,45819,"Croswell, Long, Emel",Royce
+33M,H,3,2,kallat,12,,45819,"Croswell, Long, Emel",Royce
+33M,H,4,1,kallat,22,,45819,"Croswell, Long, Emel",Royce
+33M,H,4,1,vacspp,2,,45819,"Croswell, Long, Emel",Royce
+33M,H,4,1,amespp,2,,45819,"Croswell, Long, Emel",Royce
+33M,H,4,2,kallat,7,,45819,"Croswell, Long, Emel",Royce
+33M,C,1,1,kallat,24,,45819,"Croswell, Long, Emel",Royce
+33M,C,1,1,hamvir,1,,45819,"Croswell, Long, Emel",Royce
+33M,C,1,2,kallat,6,,45819,"Croswell, Long, Emel",Royce
+33M,C,2,1,kallat,13,,45819,"Croswell, Long, Emel",Royce
+33M,C,2,1,vacspp,2,,45819,"Croswell, Long, Emel",Royce
+33M,C,2,2,kallat,2,,45819,"Croswell, Long, Emel",Royce
+33M,C,3,1,kallat,12,,45819,"Croswell, Long, Emel",Royce
+33M,C,3,1,vacspp,8,,45819,"Croswell, Long, Emel",Royce
+33M,C,3,2,kallat,11,,45819,"Croswell, Long, Emel",Royce
+33M,C,4,1,kallat,6,,45819,"Croswell, Long, Emel",Royce
+33M,C,4,1,hamver,1,,45819,"Croswell, Long, Emel",Royce
+33M,C,4,2,kallat,1,,45819,"Croswell, Long, Emel",Royce
+33U,MH,1,1,kallat,1,,45827,"Croswell, Long",Royce
+33U,MH,1,2,kallat,2,,45827,"Croswell, Long",Royce
+33U,MH,3,1,-,0,,45827,"Croswell, Long",Royce
+33U,MH,3,2,-,0,,45827,"Croswell, Long",Royce
+33U,M,1,1,-,0,,45827,"Croswell, Long",Royce
+33U,M,1,2,-,0,,45827,"Croswell, Long",Royce
+33U,M,3,1,-,0,,45827,"Croswell, Long",Royce
+33U,M,3,2,-,0,,45827,"Croswell, Long",Royce
+75M,H,1,1,kallat,7,,45827,"Croswell, Long",Royce
+75M,H,1,1,sasalb,4,,45827,"Croswell, Long",Royce
+75M,H,1,1,vacspp,4,,45827,"Croswell, Long",Royce
+75M,H,1,2,kallat,7,,45827,"Croswell, Long",Royce
+75M,H,1,2,sasalb,2,,45827,"Croswell, Long",Royce
+75M,H,2,1,vacspp,2,,45827,"Croswell, Long",Royce
+75M,H,2,1,kallat,2,,45827,"Croswell, Long",Royce
+75M,H,2,2,sasalb,1,,45827,"Croswell, Long",Royce
+75M,H,2,2,kallat,2,,45827,"Croswell, Long",Royce
+75M,H,3,1,kallat,10,,45827,"Croswell, Long",Royce
+75M,H,3,1,vacspp,13,,45827,"Croswell, Long",Royce
+75M,H,3,2,kallat,9,,45827,"Croswell, Long",Royce
+75M,H,4,1,kallat,9,,45827,"Croswell, Long",Royce
+75M,H,4,1,acerub,7,,45827,"Croswell, Long",Royce
+75M,H,4,2,kallat,7,,45827,"Croswell, Long",Royce
+75M,H,4,2,acerub,10,,45827,"Croswell, Long",Royce
+75M,H,4,2,sasalb,2,,45827,"Croswell, Long",Royce
+75M,C,1,1,kallat,1,,45827,"Croswell, Long",Royce
+75M,C,1,2,-,0,,45827,"Croswell, Long",Royce
+75M,C,3,1,kallat,7,,45827,"Croswell, Long",Royce
+75M,C,3,2,-,0,,45827,"Croswell, Long",Royce
+75M,FB,1,1,kallat,15,,45827,"Croswell, Long",Royce
+75M,FB,1,1,vacspp,1,,45827,"Croswell, Long",Royce
+75M,FB,1,2,kallat,10,,45827,"Croswell, Long",Royce
+75M,FB,3,1,vacspp,2,,45827,"Croswell, Long",Royce
+75M,FB,3,1,kallat,3,,45827,"Croswell, Long",Royce
+75M,FB,3,1,ilemuc,1,,45827,"Croswell, Long",Royce
+75M,FB,3,2,kallat,4,,45827,"Croswell, Long",Royce

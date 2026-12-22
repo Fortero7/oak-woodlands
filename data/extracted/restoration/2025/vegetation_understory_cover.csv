@@ -1,0 +1,1457 @@
+Site,Plot,Subplot,Quadrat,Trees,Shrubs,Gram,Forbs,Ferns,Soil,Rock,Litter,Comments,Date,Crew,Entered by
+100M,BM,3,1,5,60,0,1,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,3,2,3,85,0,0,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,3,3,5,30,0,0,5,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,3,4,4,35,0,0,0,0,2,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,4,1,3,80,0,2,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,4,2,1,55,0,0,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,4,3,2,60,0,0,0,0,1,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,4,4,3,35,0,0,0,0,0,95,CWD - 5%,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,1,1,0,30,0,3,0,0,1,95,Tree/shrub overhang - 60%,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,1,2,0,80,0,0,0,0,2,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,1,3,1,90,0,0,5,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,1,4,1,65,0,1,6,0,0,85,Tree - 5%,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,3,1,0,95,0,0,0,0,0,95,CWD - 7%,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,3,2,0,10,0,1,0,0,0,95,"Tree/shrub overhang - 90%, CWD - 15%",45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,3,3,1,95,0,0,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,3,4,0,15,0,0,0,0,0,95,"T/s overhang - 90%, Tree - 5%",45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,1,1,0,90,0,0,5,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,1,2,0,90,0,10,3,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,1,3,0,90,0,25,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,1,4,1,95,0,0,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,3,1,0,95,0,0,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,3,2,0,45,0,0,0,0,0,95,"T/s overhang - 80%, CWD - 8%",45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,3,3,0,90,0,0,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033U,C,3,4,0,70,0,0,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,BH,1,1,1,95,0,0,10,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,BH,1,2,1,75,0,7,0,0,2,93,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,BH,1,3,5,90,0,0,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,BH,1,4,3,85,0,0,30,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,BH,3,1,0,85,0,0,0,0,0,90,CWD - 15%,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,BH,3,2,0,90,0,3,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,BH,3,3,40,25,0,0,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,BH,3,4,1,80,0,0,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,B,1,3,0,80,0,0,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,B,1,1,0,90,0,5,3,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,B,1,2,1,90,0,6,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,B,1,4,9,45,0,2,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,B,3,1,0,75,0,0,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,B,3,2,2,80,0,0,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,B,3,3,2,25,0,0,0,0,3,92,35 overhang shrub,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,B,3,4,5,50,0,0,5,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,F,1,1,1,75,0,1,15,0,0,95,Tree takes up 5% plot,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,F,1,2,1,75,0,1,7,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,F,1,3,1,75,0,1,10,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,F,1,4,3,5,0,1,0,0,0,95,Overhang shrub 25,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,F,3,1,0,75,0,0,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,F,3,2,4,80,0,1,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,F,3,3,4,70,0,3,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,F,3,4,3,50,0,4,0,0,0,95,,45868,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,FH,1,3,1,65,0,1,0,0,0,91,CWD - 4%,45869,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,FH,1,1,1,3,0,2,0,0,0,90,"Shrub overhang - 10, 5 tree",45869,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,FH,1,2,0,7,0,1,0,0,0,95,Shrub overhang - 60%,45869,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,FH,1,4,1,5,0,1,0,0,0,85,"Shrub overhang - 50, CWD - 25",45869,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,FH,3,1,0,95,0,0,0,0,0,95,,45869,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,FH,3,3,5,65,0,0,0,0,0,95,75% shrub overhang,45869,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,FH,3,2,1,95,0,7,5,0,0,95,15 CWD,45869,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,FH,3,4,1,95,0,0,10,0,0,95,,45869,"Bock, Long, Porter, Torrey",Jake Skipton
+033UM,FBH,1,1,2,75,0,1,2,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FBH,1,2,2,60,0,0,0,0,0,95,CWD - 5,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FBH,1,3,1,60,0,1,0,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FBH,1,4,1,60,0,5,0,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FBH,3,1,0,60,0,0,2,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FBH,3,2,1,70,0,0,5,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FBH,3,3,0,90,0,2,0,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FBH,3,4,1,90,0,0,10,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FB,1,1,1,35,0,2,0,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FB,1,2,5,20,0,4,0,0,0,85,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FB,1,3,0,95,0,35,0,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FB,1,4,0,70,0,15,0,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FB,3,1,3,70,0,2,0,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FB,3,2,2,85,0,2,0,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FB,3,3,5,10,0,10,0,0,0,95,10% Pitch pine,45873,"Emel, Long, Porter, Bock",Jake Skipton
+033UM,FB,3,4,1,90,0,1,0,0,0,95,,45873,"Emel, Long, Porter, Bock",Jake Skipton
+100M,FBM,1,1,15,35,0,2,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,1,2,1,45,0,0,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,1,3,1,55,1,0,0,0,1,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,1,4,4,60,0,1,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,2,1,30,75,0,0,0,0,1,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,2,2,5,15,0,0,0,0,0,90,10 - CWD,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,2,3,7,50,0,0,0,0,1,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,2,4,5,15,0,0,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,3,1,3,45,0,0,3,0,0,95,3 - CWD,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,3,2,2,10,0,0,0,0,1,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,3,3,5,40,0,0,0,0,0,80,20 - CWD,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,3,4,8,80,0,2,7,0,10,90,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,4,1,7,30,0,0,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,4,2,3,6,0,0,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,4,3,4,35,0,0,0,0,0,95,CWD - 3,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,FBM,4,4,3,7,0,0,0,0,1,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,1,1,5,65,0,1,0,0,0,95,CWD - 10,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,1,2,8,85,0,0,0,0,0,95,Flag not center rock,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,1,3,5,70,0,0,0,0,1,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,1,4,3,40,0,0,0,0,0,95,CWD - 5,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,2,1,1,60,0,1,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,2,2,2,55,0,1,0,0,2,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,2,3,3,25,0,0,0,0,0,95,CWD - 15,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,BM,2,4,4,30,0,1,0,0,0,95,,45866,"Bock, Long, Porter, Torrey",Jake Skipton
+100M,MH,1,1,15,10,0,0,0,0,0,80,CWD - 20,45860,"Quentin, Cody",Jake Skipton
+100M,MH,1,2,15,20,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,MH,1,3,20,75,0,2,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,MH,1,4,15,5,0,0,30,0,0,80,CWD - 20,45860,"Quentin, Cody",Jake Skipton
+100M,MH,3,1,20,20,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,MH,3,2,4,75,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,MH,3,3,40,50,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,MH,3,4,25,55,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,M,1,1,2,50,0,0,0,0,7,90,,45860,"Quentin, Cody",Jake Skipton
+100M,M,1,2,6,5,0,0,0,0,0,70,CWD - 35,45860,"Quentin, Cody",Jake Skipton
+100M,M,1,3,3,30,0,0,0,0,0,90,CWD - 10,45860,"Quentin, Cody",Jake Skipton
+100M,M,1,4,7,30,0,0,0,0,0,85,CWD - 15,45860,"Quentin, Cody",Jake Skipton
+100M,M,3,1,0,50,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,M,3,2,20,65,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,M,3,3,7,60,0,0,0,0,0,90,CWD - 5,45860,"Quentin, Cody",Jake Skipton
+100M,M,3,4,20,95,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,FMH,1,1,2,25,0,0,0,0,0,95,CWD - 5,45860,"Quentin, Cody",Jake Skipton
+100M,FMH,1,2,1,30,0,1,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,FMH,1,3,5,35,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,FMH,1,4,3,5,1,0,0,20,1,80,,45860,"Quentin, Cody",Jake Skipton
+100M,FMH,3,1,1,20,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,FMH,3,2,3,70,0,0,0,0,0,90,CWD - 7,45860,"Quentin, Cody",Jake Skipton
+100M,FMH,3,3,1,65,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,FMH,3,4,1,30,0,0,0,0,0,95,,45860,"Quentin, Cody",Jake Skipton
+100M,MH,2,1,1,50,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,MH,2,2,5,40,0,0,4,0,0,90,CWD - 5,No date or crew listed (marked on sheet),,Jake Skipton
+100M,MH,2,3,0,35,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,MH,2,4,3,50,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,MH,4,1,1,25,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,MH,4,2,0,10,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,MH,4,3,0,85,0,0,0,0,0,95,CWD - 1,No date or crew listed (marked on sheet),,Jake Skipton
+100M,MH,4,4,8,50,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,M,2,1,10,10,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,M,2,2,15,5,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,M,2,3,5,15,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,M,2,4,1,30,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,M,4,1,3,30,0,0,0,0,0,95,CWD - 5,No date or crew listed (marked on sheet),,Jake Skipton
+100M,M,4,2,2,75,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,M,4,3,1,50,0,5,15,0,5,90,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,M,4,4,10,50,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FMH,2,1,5,40,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FMH,2,2,8,15,0,0,5,0,0,90,CWD - 5,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FMH,2,3,8,15,0,1,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FMH,2,4,5,15,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FMH,4,1,3,30,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FMH,4,2,8,15,2,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FMH,4,3,6,40,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FMH,4,4,5,15,0,0,0,0,0,90,CWD - 10,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FM,2,1,7,10,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FM,2,2,10,10,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FM,2,3,15,10,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FM,2,4,3,25,0,1,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FM,4,1,10,80,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FM,4,2,5,60,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FM,4,3,7,80,0,0,1,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FM,4,4,3,30,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FBH,2,1,0,85,0,2,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FBH,2,2,25,60,0,5,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FBH,2,3,3,90,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FBH,2,4,0,90,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FBH,4,1,0,90,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FBH,4,2,10,20,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FBH,4,3,30,60,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FBH,4,4,0,70,0,0,0,0,0,90,CWD - 10,45861,"Emel, Hill",Jake Skipton
+100M,FB,2,1,1,80,0,5,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FB,2,2,10,90,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FB,2,3,50,40,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FB,2,4,5,80,0,4,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FB,4,1,2,40,0,5,0,0,0,95,Slash - 50,45861,"Emel, Hill",Jake Skipton
+100M,FB,4,2,2,50,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,FB,4,3,1,90,0,0,0,0,0,90,CWD - 2,45861,"Emel, Hill",Jake Skipton
+100M,FB,4,4,20,85,0,0,0,0,0,95,,45861,"Emel, Hill",Jake Skipton
+100M,BH,2,1,1,90,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,BH,2,2,2,85,0,4,0,0,0,95,CWD - 1%,No date or crew listed (marked on sheet),,Jake Skipton
+100M,BH,2,3,1,90,0,2,0,0,0,95,Tree in plot - 5%,No date or crew listed (marked on sheet),,Jake Skipton
+100M,BH,2,4,1,95,0,0,0,0,0,75,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,BH,4,1,3,95,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,BH,4,2,2,95,0,5,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,BH,4,3,1,50,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,BH,4,4,1,85,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,B,2,1,2,95,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,B,2,2,4,80,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,B,2,3,5,80,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,B,2,4,7,75,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,B,4,1,3,85,0,4,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,B,4,2,1,70,0,2,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,B,4,3,2,75,0,5,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,B,4,4,8,60,0,4,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FBMH,2,1,5,10,0,1,0,15,8,75,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FBMH,2,2,6,20,0,5,0,0,0,75,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FBMH,2,3,8,20,0,0,0,0,2,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FBMH,2,4,15,45,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FBMH,4,1,5,0,0,2,0,0,10,85,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FBMH,4,2,15,15,25,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FBMH,4,3,10,8,0,0,0,0,0,95,,No date or crew listed (marked on sheet),,Jake Skipton
+100M,FBMH,4,4,8,10,0,0,0,5,1,80,10 - CWD,No date or crew listed (marked on sheet),,Jake Skipton
+100M,BH,1,1,1,80,0,2,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,BH,1,2,1,90,0,0,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,BH,1,3,1,35,0,0,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,BH,1,4,2,90,0,0,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,BH,3,1,2,90,0,0,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,BH,3,2,55,75,0,0,0,0,0,90,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,BH,3,3,35,85,0,0,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,BH,3,4,7,70,0,1,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,B,1,1,1,85,0,3,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,B,1,2,1,90,0,2,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,B,1,3,20,95,0,2,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,B,1,4,3,95,0,3,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,B,3,1,1,95,0,2,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,B,3,2,10,80,0,1,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,B,3,3,7,90,0,0,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,B,3,4,5,70,0,1,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,FBMH,1,1,7,5,0,1,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,FBMH,1,2,25,15,0,0,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,FBMH,1,3,8,6,0,0,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,FBMH,1,4,10,25,0,1,0,0,1,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,FBMH,3,1,0,25,0,0,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,FBMH,3,2,5,50,0,0,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,FBMH,3,3,6,65,0,0,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,FBMH,3,4,3,30,0,1,0,0,0,95,,45862,"Emel, Long, Hill, Knell,Krine?",Jake Skipton
+100M,FM,1,1,2,80,0,0,0,0,8,90,FLAG LONG BY 1,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FM,1,2,15,85,0,0,0,0,6,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FM,1,3,10,15,0,0,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FM,1,4,5,95,0,0,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FM,3,1,2,60,0,0,0,0,0,95,4 - CWD,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FM,3,2,7,4,0,1,0,0,0,95,10 - CWD,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FM,3,3,7,20,0,1,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FM,3,4,2,65,1,0,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FBH,1,1,4,80,0,0,0,0,0,85,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FBH,1,2,1,95,0,0,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FBH,1,3,2,95,0,0,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FBH,1,4,1,95,0,0,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FBH,3,1,65,80,0,1,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FBH,3,2,7,70,0,0,0,0,0,95,5 - CWD,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FBH,3,3,3,80,0,0,0,0,0,95,6 - CWD,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FBH,3,4,30,90,0,0,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FB,1,1,1,85,0,0,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FB,1,2,8,85,0,1,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FB,1,3,2,90,0,0,0,0,0,90,10 - CWD,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FB,1,4,1,95,0,0,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FB,3,1,1,95,0,2,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FB,3,2,1,90,0,1,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FB,3,3,4,90,0,0,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100M,FB,3,4,1,90,0,3,0,0,0,95,,45861,"Emel, Knell, Hill, Long",Jake Skipton
+100UM,MH,2,1,1,15,0,2,0,0,1,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,2,2,0,5,0,0,1,0,1,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,2,3,1,5,0,0,0,0,3,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,2,4,10,5,0,0,10,0,0,95,CWD - 5,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,4,1,1,10,0,0,1,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,4,2,1,5,0,0,0,0,0,95,Tree - 5,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,4,3,5,5,0,5,2,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,4,4,2,10,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,2,1,10,40,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,2,2,2,20,0,2,0,0,0,90,CWD - 10,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,2,3,1,10,0,0,0,0,0,95,CWD - 2,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,2,4,1,20,0,0,0,0,0,90,CWD - 20,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,4,1,1,5,1,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,4,2,1,20,2,1,0,0,0,95,CWD - 2,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,4,3,2,50,0,0,2,0,0,95,CWD - 5,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,4,4,2,50,0,2,10,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100M,H,2,1,1,95,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100M,H,2,2,10,90,0,1,0,0,0,95,CWD - 10,45854,"Emel, Croswell, Long",Jake Skipton
+100M,H,2,3,30,70,0,0,0,0,0,90,CWD - 10,45854,"Emel, Croswell, Long",Jake Skipton
+100M,H,2,4,3,85,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100M,H,4,1,15,70,0,1,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100M,H,4,2,0,60,0,1,5,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100M,H,4,3,1,15,30,0,60,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100M,H,4,4,0,95,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100M,Control,2,1,30,50,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100M,Control,2,2,20,75,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,1,1,1,15,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,1,2,1,15,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,1,3,1,35,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,1,4,2,50,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,3,1,0,7,0,0,0,0,0,95,1 - CWD,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,3,2,1,7,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,3,3,1,10,0,0,0,0,0,90,7 - CWD,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,MH,3,4,1,15,2,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,1,1,3,60,0,0,3,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,1,2,1,5,0,0,15,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,1,3,1,7,0,0,1,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,1,4,1,25,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,3,1,1,20,0,0,0,0,0,95,7 - Tree,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,3,2,1,10,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,3,3,3,8,0,1,0,0,0,90,8 - CWD,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,M,3,4,1,3,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,H,1,1,0,95,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,H,1,2,0,85,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,H,1,3,0,90,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,H,1,4,0,80,0,0,0,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,H,3,1,1,15,0,0,90,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,H,3,2,2,5,0,0,90,0,0,95,,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,H,3,3,20,3,2,0,40,0,0,95,4 - CWD,45854,"Emel, Croswell, Long",Jake Skipton
+100UM,H,3,4,10,7,0,0,55,0,3,90,,45854,"Emel, Croswell, Long",Jake Skipton
+100M,Control,1,1,60,25,0,0,5,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,Control,1,2,20,15,20,0,5,0,0,70,25 - CWD,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,Control,1,3,30,10,0,0,30,0,30,65,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,Control,1,4,15,6,0,0,45,0,0,50,45 - CWD,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,Control,3,1,3,80,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,Control,3,2,25,95,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,Control,3,3,4,85,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,Control,3,4,0,90,0,1,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,FH,1,1,7,95,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,FH,1,2,1,75,5,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,FH,1,3,7,95,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,FH,1,4,5,90,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,FH,3,1,6,65,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,FH,3,2,0,80,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,FH,3,3,5,95,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,FH,3,4,2,90,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,BMH,1,1,5,40,0,0,0,0,2,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,BMH,1,2,15,50,0,1,7,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,BMH,1,3,5,70,0,1,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,BMH,1,4,4,65,0,0,0,0,0,95,3 - CWD,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,BMH,3,1,2,45,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,BMH,3,2,4,35,0,0,0,0,0,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,BMH,3,3,5,55,0,0,0,0,3,95,,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,BMH,3,4,5,20,0,0,0,0,0,95,10 - CWD,45855,"Croswell, Emel, Hill, Long, Torrey",Jake Skipton
+100M,Control,2,3,20,80,0,1,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,Control,2,4,10,50,3,0,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,Control,4,1,5,90,0,0,0,0,0,90,CWD - 5,45857,No crew listed (marked on sheet),Jake Skipton
+100M,Control,4,2,5,85,0,0,1,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,Control,4,3,5,95,0,0,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,Control,4,4,4,95,0,0,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,FH,2,1,20,65,0,0,0,0,0,90,CWD - 5,45857,No crew listed (marked on sheet),Jake Skipton
+100M,FH,2,2,5,85,0,3,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,FH,2,3,1,80,0,0,0,0,0,95,tree in plot - 5,45857,No crew listed (marked on sheet),Jake Skipton
+100M,FH,2,4,0,50,0,0,0,0,0,90,CWD - 20,45857,No crew listed (marked on sheet),Jake Skipton
+100M,FH,4,1,20,50,0,0,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,FH,4,2,2,90,0,0,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,FH,4,3,3,95,0,0,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,FH,4,4,1,55,0,0,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,BMH,2,1,5,65,0,0,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,BMH,2,2,0,70,0,0,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,BMH,2,3,10,60,0,0,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,BMH,2,4,10,65,0,1,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,BMH,4,1,5,25,3,1,0,50,2,50,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,BMH,4,2,1,50,0,0,0,0,0,90,CWD - 8%,45857,No crew listed (marked on sheet),Jake Skipton
+100M,BMH,4,3,0,50,0,0,0,0,0,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,BMH,4,4,7,40,0,0,0,0,1,95,,45857,No crew listed (marked on sheet),Jake Skipton
+100M,FBMH,2,1,1,10,0,0,2,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,FBMH,2,2,1,30,0,0,3,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,FBMH,2,3,2,25,0,1,0,0,0,95,CWD - 3,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,FBMH,2,4,2,25,0,0,15,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,FBMH,4,1,1,15,0,0,0,0,0,95,CWD - 25,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,FBMH,4,2,4,10,0,0,0,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,FBMH,4,3,3,30,0,0,0,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,FBMH,4,4,1,5,0,0,0,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BMH,2,1,1,10,0,0,2,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BMH,2,2,1,25,0,0,5,0,0,95,CWD - 5,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BMH,2,3,5,35,0,0,20,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BMH,2,4,1,45,0,0,4,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BMH,4,1,2,20,0,0,0,0,0,95,Tree in plot - 5,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BMH,4,2,1,25,0,0,0,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BMH,4,3,1,10,2,1,0,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BMH,4,4,5,40,0,0,0,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BM,2,1,2,10,4,0,4,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BM,2,2,3,40,0,0,0,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BM,2,3,4,10,0,0,3,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BM,2,4,2,50,0,0,5,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BM,4,1,1,55,0,0,0,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BM,4,2,0,30,0,0,0,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BM,4,3,1,50,0,1,2,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100M,BM,4,4,1,40,3,0,0,0,0,95,,45854,"Croswell, Cody, Emel",Jake Skipton
+100UM,FBMH,1,1,1,6,0,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,FBMH,1,2,2,10,1,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,FBMH,1,3,3,1,0,1,0,0,2,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,FBMH,1,4,1,4,0,1,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,FBMH,3,1,1,7,0,0,0,0,0,90,5 - CWD,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,FBMH,3,2,1,20,0,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,FBMH,3,3,1,15,0,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,FBMH,3,4,4,55,0,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BMH,1,1,0,20,0,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BMH,1,2,2,30,0,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BMH,1,3,0,15,0,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BMH,1,4,1,7,0,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BMH,3,1,0,10,2,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BMH,3,2,3,65,1,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BMH,3,3,2,60,0,0,15,0,0,90,5 - CWD,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BMH,3,4,1,15,0,0,3,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BM,1,1,1,7,0,0,0,10,10,85,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BM,1,2,1,20,0,0,0,0,0,90,6 - CWD,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BM,1,3,1,35,0,0,1,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BM,1,4,1,9,0,0,40,0,0,50,45,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BM,3,1,1,20,0,0,2,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BM,3,2,1,20,0,0,0,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BM,3,3,1,15,1,0,2,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,BM,3,4,1,20,0,0,2,0,0,95,,45854,"Long, Croswell, Emel",Jake Skipton
+100UM,H,4,1,2,80,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,H,4,2,1,85,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,H,4,3,1,35,0,0,0,0,0,90,CWD - 10,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,H,4,4,2,30,0,2,0,0,0,80,CWD - 20,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,BH,2,1,0,35,0,1,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,BH,2,2,0,20,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,BH,2,3,0,85,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,BH,2,4,0,45,0,0,0,0,0,85,CWD - 10,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,BH,4,1,2,60,0,0,25,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,BH,4,2,0,45,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,BH,4,3,1,65,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,BH,4,4,5,55,0,1,3,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,B,2,1,1,75,0,1,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,B,2,2,2,55,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,B,2,3,1,85,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,B,2,4,0,95,0,0,0,0,0,85,CWD - 10,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,B,4,1,1,65,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,B,4,2,3,30,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,B,4,3,1,90,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,B,4,4,1,85,0,3,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,FB,2,1,0,50,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,FB,2,2,1,50,0,0,0,0,0,95,CWD - 15,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,FB,2,3,2,85,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,FB,2,4,2,70,0,0,5,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,FB,4,1,2,40,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,FB,4,2,5,70,0,0,0,0,0,95,,45846,"Croswell, Emel, Hill, Long",Jake Skipton
+100UM,FBH,1,1,1,45,0,1,2,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FBH,1,2,0,50,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FBH,1,3,1,45,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FBH,1,4,1,65,0,5,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FBH,3,1,1,95,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FBH,3,2,1,95,0,1,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FBH,3,3,1,40,0,1,0,0,0,90,CWD - 10,45852,"Quentin, Cody",Jake Skipton
+100UM,FBH,3,4,1,85,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,1,1,2,90,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,1,2,0,95,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,1,3,0,75,0,0,5,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,1,4,1,70,0,1,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,3,1,1,70,0,3,3,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,3,2,3,50,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,3,3,1,40,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,3,4,3,80,0,0,0,0,0,75,tree - 15,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,1,1,2,35,0,1,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,1,2,1,40,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,1,3,0,90,0,1,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,1,4,1,80,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,3,1,1,70,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,3,2,4,65,0,0,1,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,3,3,3,80,0,0,0,0,0,95,,45852,"Quentin, Cody",Jake Skipton
+100UM,FH,3,4,3,70,0,0,0,0,0,95,tree - 5,45852,"Quentin, Cody",Jake Skipton
+100UM,FMH,1,1,0,15,0,0,1,15,0,80,,45853,Long,Jake Skipton
+100UM,FMH,1,2,0,10,0,0,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FMH,1,3,0,1,0,0,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FMH,1,4,0,10,0,0,0,0,0,80,15,45853,Long,Jake Skipton
+100UM,FMH,3,1,4,80,0,1,0,0,0,95,Tree - 7,45853,Long,Jake Skipton
+100UM,FMH,3,2,1,35,0,1,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FMH,3,3,1,10,0,0,1,0,0,80,Tree - 15,45853,Long,Jake Skipton
+100UM,FMH,3,4,1,20,0,0,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FM,1,1,0,3,0,0,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FM,1,2,3,4,0,0,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FM,1,3,2,20,0,0,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FM,1,4,0,5,0,0,0,0,10,85,,45853,Long,Jake Skipton
+100UM,FM,3,1,1,30,0,0,0,0,0,80,15 - CWD,45853,Long,Jake Skipton
+100UM,FM,3,2,1,15,0,1,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FM,3,3,1,20,0,1,3,0,0,95,,45853,Long,Jake Skipton
+100UM,FM,3,4,0,8,0,1,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FBM,1,1,1,10,0,1,1,0,0,95,1 - CWD,45853,Long,Jake Skipton
+100UM,FBM,1,2,0,6,0,0,0,0,0,75,30 - CWD,45853,Long,Jake Skipton
+100UM,FBM,1,3,0,2,0,0,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FBM,1,4,0,3,0,0,10,0,0,95,,45853,Long,Jake Skipton
+100UM,FBM,3,1,1,15,0,0,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FBM,3,2,2,60,0,0,0,0,0,90,6 - CWD,45853,Long,Jake Skipton
+100UM,FBM,3,3,1,55,0,0,0,0,0,95,,45853,Long,Jake Skipton
+100UM,FBM,3,4,1,75,0,0,15,0,0,95,,45853,Long,Jake Skipton
+100UM,FMH,2,1,0,25,0,0,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FMH,2,2,1,45,0,0,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FMH,2,3,1,40,0,0,0,0,0,95,CWD - 1,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FMH,2,4,5,65,0,1,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FMH,4,1,0,40,1,0,2,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FMH,4,2,1,25,0,0,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FMH,4,3,1,5,0,5,2,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FMH,4,4,0,10,0,0,2,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FM,2,1,0,10,0,0,0,0,1,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FM,2,2,1,5,0,0,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FM,2,3,0,10,0,0,0,0,0,95,CWD - 10,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FM,2,4,0,20,0,0,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FM,4,1,0,10,0,0,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FM,4,2,1,5,0,0,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FM,4,3,2,10,0,0,0,0,1,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FM,4,4,1,5,0,2,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FBM,2,1,0,5,0,0,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FBM,2,2,1,3,0,0,0,0,2,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FBM,2,3,2,3,0,0,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FBM,2,4,2,20,0,2,20,0,1,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FBM,4,1,2,15,0,0,3,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FBM,4,2,1,5,0,0,0,0,0,95,CWD - 20,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FBM,4,3,1,25,0,0,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FBM,4,4,0,5,0,0,0,0,0,95,,45853,"Croswell, Long, Emel",Jake Skipton
+100UM,FB,3,3,3,75,0,0,5,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FB,3,4,5,40,0,1,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FBH,2,1,1,75,0,1,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FBH,2,2,1,55,0,0,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FBH,2,3,2,60,0,0,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FBH,2,4,0,75,0,2,0,0,0,90,CWD - 1-,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FBH,4,1,2,55,0,0,0,0,0,95,CWD - 5,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FBH,4,2,1,85,0,0,5,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FBH,4,3,1,85,0,0,5,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FBH,4,4,1,70,0,0,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FH,2,1,1,90,0,0,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FH,2,2,1,65,0,0,25,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FH,2,3,5,70,0,1,10,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FH,2,4,3,75,0,0,5,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FH,4,1,5,40,0,2,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FH,4,2,4,50,0,1,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FH,4,3,3,70,0,8,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,FH,4,4,3,20,0,1,0,0,0,95,"dead tree, 90% CWD",45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,F,2,1,1,15,0,1,0,0,0,95,tree in plot 10%,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,F,2,2,1,10,0,0,0,0,0,95,CWD - 5,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,F,2,3,1,30,0,0,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,F,2,4,0,70,0,0,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,F,4,1,2,50,2,0,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,F,4,2,1,20,0,0,0,0,0,95,mass - 20,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,F,4,3,5,65,0,0,1,0,0,90,CWD - 10,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,F,4,4,5,70,5,1,0,0,0,95,,45848,"Croswell, Long, Emel, Hill",Jake Skipton
+100UM,BH,1,1,0,80,0,0,0,0,0,90,tree - 10,45847,"Quentin, Cody",Jake Skipton
+100UM,BH,1,2,1,90,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,BH,1,3,1,5,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,BH,1,4,2,40,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,BH,3,1,0,90,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,BH,3,2,1,80,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,BH,3,3,0,75,0,0,0,0,0,90,tree - 5,45847,"Quentin, Cody",Jake Skipton
+100UM,BH,3,4,1,65,0,0,1,0,0,90,CWD - 30,45847,"Quentin, Cody",Jake Skipton
+100UM,B,1,1,0,85,0,0,0,0,0,95,CWD - 2,45847,"Quentin, Cody",Jake Skipton
+100UM,B,1,2,0,75,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,B,1,3,1,70,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,B,1,4,1,60,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,B,3,1,0,85,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,B,3,2,1,80,0,0,0,0,0,95,tree - 5,45847,"Quentin, Cody",Jake Skipton
+100UM,B,3,3,1,50,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,B,3,4,0,35,0,2,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,FB,1,1,3,65,0,0,1,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,FB,1,2,1,85,0,0,7,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,FB,1,3,1,50,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,FB,1,4,0,70,0,1,0,0,0,90,tree - 10,45847,"Quentin, Cody",Jake Skipton
+100UM,FB,3,1,1,35,0,0,0,0,0,75,CWD - 25,45847,"Quentin, Cody",Jake Skipton
+100UM,FB,3,2,0,95,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,FB,3,3,1,75,0,1,5,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,FB,3,4,1,70,0,0,0,0,0,95,,45847,"Quentin, Cody",Jake Skipton
+100UM,Control,1,1,1,65,0,0,0,0,0,90,CWD - 10,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,1,2,1,90,0,1,2,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,1,3,1,65,0,0,20,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,1,4,3,95,0,0,0,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,2,1,1,60,0,0,0,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,2,2,1,50,0,0,5,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,2,3,1,15,0,0,0,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,2,4,1,35,3,1,0,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,3,1,2,60,0,1,4,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,3,2,1,50,0,0,0,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,3,3,1,50,0,1,0,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,3,4,2,65,2,0,3,0,0,90,CWD - 10,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,4,1,0,95,0,0,2,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,4,2,1,35,0,0,0,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,4,3,2,65,0,2,0,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,Control,4,4,1,100,0,0,0,0,0,90,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,H,2,1,1,75,0,1,0,0,0,95,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,H,2,2,2,70,0,4,0,0,0,95,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,H,2,3,1,50,0,2,0,0,0,95,,45845,"Croswell, Emel, Hill",Jake Skipton
+100UM,H,2,4,1,80,0,2,0,0,0,95,,45845,"Croswell, Emel, Hill",Jake Skipton
+75UM,F,1,1,1,55,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,F,1,2,0,65,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,F,1,3,0,70,0,0,0,0,0,80,CWD - 15,45840,"Morgan, Cody",Jake Skipton
+75UM,F,1,4,0,90,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,F,3,1,1,55,0,0,1,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,F,3,2,0,80,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,F,3,3,0,60,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,F,3,4,2,50,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,H,1,1,0,85,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,H,1,2,1,80,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,H,1,3,1,75,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,H,1,4,0,60,0,0,3,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,H,3,1,0,5,0,0,0,0,1,75,,45840,"Morgan, Cody",Jake Skipton
+75UM,H,3,2,0,95,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,H,3,3,1,90,0,0,3,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,H,3,4,0,50,0,0,0,0,0,60,,45840,"Morgan, Cody",Jake Skipton
+100UM,H,1,1,0,80,0,0,0,0,0,15,CWD - 20,45840,"Morgan, Cody",Jake Skipton
+100UM,H,1,2,0,85,0,0,25,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+100UM,H,1,3,0,90,0,0,20,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+100UM,H,1,4,1,70,0,0,25,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+100UM,H,3,1,1,95,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+100UM,H,3,2,0,65,0,0,0,0,0,85,CWD - 7,45840,"Morgan, Cody",Jake Skipton
+100UM,H,3,3,1,70,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+100UM,H,3,4,0,90,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75M,MH,2,1,1,75,0,0,10,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75M,MH,2,2,1,50,0,0,10,0,1,90,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75M,MH,2,3,5,55,0,0,25,0,2,90,stump - 5,45835,"Croswell, Long, Silanskis",Jake Skipton
+75M,MH,2,4,1,75,0,0,50,0,2,90,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75M,MH,4,1,25,50,0,0,25,0,0,90,CWD - 5,45835,"Croswell, Long, Silanskis",Jake Skipton
+75M,MH,4,2,20,50,0,0,2,0,0,90,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75M,MH,4,3,0,5,0,0,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75M,MH,4,4,5,15,0,0,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,B,2,1,1,80,0,0,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,B,2,2,0,50,0,1,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,B,2,3,0,50,0,0,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,B,2,4,0,65,0,0,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,B,4,1,0,70,0,0,0,0,0,95,CWD - 5,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,B,4,2,0,75,0,0,1,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,B,4,3,0,80,0,0,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,B,4,4,5,90,0,0,5,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FBH,2,1,5,65,0,0,1,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FBH,2,2,0,80,0,0,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FBH,2,3,0,100,0,0,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FBH,2,4,0,70,0,0,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FBH,4,1,0,45,0,1,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FBH,4,2,1,80,0,0,25,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FBH,4,3,0,75,0,1,0,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FBH,4,4,3,45,0,2,5,0,0,95,,45835,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FB,2,1,0,65,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FB,2,2,0,50,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FB,2,3,0,75,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FB,2,4,0,60,0,0,1,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FB,4,1,5,50,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FB,4,2,0,85,0,0,0,0,0,90,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FB,4,3,0,75,0,0,15,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FB,4,4,0,90,0,0,10,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,M,1,1,1,15,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,M,1,2,0,7,0,0,25,0,0,90,CWD - 3,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,M,1,3,3,20,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,M,1,4,2,15,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,M,3,1,2,20,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,M,3,2,1,30,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,M,3,3,3,40,0,0,4,0,0,95,tree - 2,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,M,3,4,2,15,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,MH,1,1,0,10,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,MH,1,2,1,10,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,MH,1,3,1,15,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,MH,1,4,1,2,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,MH,3,1,1,20,0,0,0,0,7,85,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,MH,3,2,1,80,0,0,0,0,0,95,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,MH,3,3,0,10,0,0,0,0,5,90,,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,MH,3,4,0,15,0,0,0,0,5,80,CWD - 10,45838,"Croswell, Long, Silanskis",Jake Skipton
+75UM,B,1,1,0,70,0,0,20,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,B,1,2,0,80,0,0,5,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,B,1,3,0,85,0,0,15,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,B,1,4,0,95,0,0,0,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,B,3,1,0,5,0,0,0,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,B,3,2,2,65,0,0,0,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,B,3,3,2,80,0,0,0,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,B,3,4,2,50,0,0,5,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FBH,1,1,0,85,0,0,2,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FBH,1,2,15,85,0,0,10,0,0,90,CWD - 7,45838,"Morgan, Cody",Jake Skipton
+75UM,FBH,1,3,1,90,0,0,0,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FBH,1,4,1,75,0,0,3,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FBH,3,1,0,90,0,0,10,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FBH,3,2,1,75,0,0,0,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FBH,3,3,2,80,0,0,1,0,7,90,,45838,"Morgan, Cody",Jake Skipton
+75UM,FBH,3,4,2,80,0,0,3,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FB,1,1,2,25,0,0,0,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FB,1,2,2,30,0,0,0,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FB,1,3,1,85,0,0,0,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FB,1,4,1,90,0,0,15,0,0,95,Tree takes up 5%,45838,"Morgan, Cody",Jake Skipton
+75UM,FB,3,1,1,40,0,0,15,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FB,3,2,0,95,0,0,15,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FB,3,3,0,75,0,0,0,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FB,3,4,0,90,0,0,0,0,0,95,,45838,"Morgan, Cody",Jake Skipton
+75UM,FBM,1,1,0,30,0,0,7,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,1,2,0,10,0,0,0,0,0,95,CWD - 2,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,1,3,1,25,0,0,3,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,1,4,0,7,0,0,20,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,3,1,1,15,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,3,2,1,8,0,0,3,0,2,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,3,3,1,7,0,0,6,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,3,4,2,10,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,BH,2,1,1,55,0,0,2,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,BH,2,2,1,60,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,BH,2,3,2,25,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,BH,2,4,2,70,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,BH,4,1,0,85,0,0,2,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,BH,4,2,0,95,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,BH,4,3,0,80,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,BH,4,4,0,85,0,0,5,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,Control,2,1,0,85,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,Control,2,2,1,60,0,0,50,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,Control,2,3,2,80,0,0,2,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,Control,2,4,0,75,0,0,10,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,Control,4,1,2,80,0,0,5,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,Control,4,2,1,85,0,0,2,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,Control,4,3,0,55,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,Control,4,4,2,70,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FM,1,1,0,10,0,0,5,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FM,1,2,1,25,0,0,20,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FM,1,3,0,1,0,1,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FM,1,4,1,5,0,0,10,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FM,3,1,1,5,0,0,0,0,0,80,CWD - 15,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FM,3,2,0,20,0,0,5,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FM,3,3,3,15,0,0,5,0,0,70,CWD - 35,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FM,3,4,1,25,0,0,0,0,1,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FMH,1,1,2,5,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FMH,1,2,2,50,0,0,10,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FMH,1,3,3,40,0,0,8,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FMH,1,4,2,6,0,0,0,0,3,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FMH,3,1,1,10,0,3,4,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FMH,3,2,1,35,0,0,3,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FMH,3,3,1,45,0,0,5,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FMH,3,4,1,20,0,0,15,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,1,1,2,10,0,0,1,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,1,2,1,10,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,1,3,1,1,0,0,0,0,0,90,CWD - 5,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,1,4,2,3,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,3,1,1,6,0,0,0,0,0,85,Tree - 5,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,3,2,2,10,0,0,1,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,3,3,1,20,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,FBM,3,4,2,4,0,0,0,0,0,95,,45839,"Croswell, Long, Morgan",Jake Skipton
+75UM,M,2,1,1,10,0,0,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,M,2,2,1,10,0,0,1,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,M,2,3,5,40,0,0,4,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,M,2,4,2,15,0,0,1,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,M,4,1,1,30,0,0,2,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,M,4,2,2,50,0,0,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,M,4,3,1,30,0,0,0,0,0,90,CWD - 5,45839,"Morgan, Levi",Jake Skipton
+75UM,M,4,4,0,30,0,0,30,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,MH,2,1,1,15,0,0,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,MH,2,2,2,30,0,0,10,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,MH,2,3,2,45,0,0,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,MH,2,4,2,45,0,0,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,MH,4,1,1,15,0,0,0,0,10,90,CWD - 4,45839,"Morgan, Levi",Jake Skipton
+75UM,MH,4,2,1,25,0,0,1,0,0,85,CWD - 10,45839,"Morgan, Levi",Jake Skipton
+75UM,MH,4,3,2,30,0,0,2,0,3,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,MH,4,4,0,25,0,0,0,0,1,80,CWD - 10,45839,"Morgan, Levi",Jake Skipton
+75UM,FM,2,1,1,15,0,0,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FM,2,2,1,45,0,0,5,0,1,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FM,2,3,0,50,0,0,0,0,2,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FM,2,4,0,60,0,0,2,0,2,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FM,4,1,0,10,0,0,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FM,4,2,1,10,0,0,0,0,2,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FM,4,3,0,10,0,0,0,0,2,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FM,4,4,0,45,0,0,1,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FMH,2,1,1,30,0,0,5,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FMH,2,2,2,15,0,0,2,0,0,90,Stump/CWD - 5,45839,"Morgan, Levi",Jake Skipton
+75UM,FMH,2,3,2,10,0,0,10,0,0,90,CWD - 5,45839,"Morgan, Levi",Jake Skipton
+75UM,FMH,2,4,1,40,0,0,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FMH,4,1,1,25,0,0,0,0,0,90,CWD - 5,45839,"Morgan, Levi",Jake Skipton
+75UM,FMH,4,2,0,35,0,2,5,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FMH,4,3,0,25,0,0,5,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FMH,4,4,1,50,0,0,25,0,0,90,CWD - 5,45839,"Morgan, Levi",Jake Skipton
+75UM,FBMH,2,1,0,15,0,0,2,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBMH,2,2,1,40,0,0,20,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBMH,2,3,2,45,0,0,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBMH,2,4,1,20,0,0,1,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBMH,4,1,0,15,0,1,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBMH,4,2,2,25,0,0,20,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBMH,4,3,1,35,0,0,5,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBMH,4,4,3,10,0,0,5,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBM,2,1,0,20,0,0,2,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBM,2,2,0,15,0,0,20,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBM,2,3,1,10,0,0,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBM,2,4,1,15,0,0,1,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBM,4,1,1,10,0,1,2,0,1,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBM,4,2,2,10,0,2,15,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBM,4,3,2,15,0,0,0,0,0,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,FBM,4,4,5,15,0,0,10,0,2,95,,45839,"Morgan, Levi",Jake Skipton
+75UM,BH,1,1,1,75,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,BH,1,2,1,70,0,0,3,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,BH,1,3,0,75,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,BH,1,4,0,85,0,0,2,0,0,85,CWD - 10,45840,"Morgan, Cody",Jake Skipton
+75UM,BH,3,1,1,80,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,BH,3,2,0,70,0,0,0,0,0,85,10% live tree,45840,"Morgan, Cody",Jake Skipton
+75UM,BH,3,3,1,20,0,0,15,0,0,90,CWD - 5,45840,"Morgan, Cody",Jake Skipton
+75UM,BH,3,4,1,70,0,0,0,0,0,85,10% live tree,45840,"Morgan, Cody",Jake Skipton
+75UM,Control,1,1,2,40,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,Control,1,2,1,85,0,0,5,0,0,80,CWD - 15,45840,"Morgan, Cody",Jake Skipton
+75UM,Control,1,3,2,60,0,0,3,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,Control,1,4,0,95,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,Control,3,1,0,70,0,0,45,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,Control,3,2,3,50,0,0,40,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,Control,3,3,0,80,0,0,0,0,0,80,CWD - 15,45840,"Morgan, Cody",Jake Skipton
+75UM,Control,3,4,0,90,0,0,0,0,0,85,CWD - 10,45840,"Morgan, Cody",Jake Skipton
+75UM,FH,1,1,0,95,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,FH,1,2,2,15,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,FH,1,3,0,45,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,FH,1,4,1,25,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,FH,3,1,0,45,0,0,0,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,FH,3,2,1,50,0,0,5,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,FH,3,3,1,40,0,0,5,0,0,95,,45840,"Morgan, Cody",Jake Skipton
+75UM,FH,3,4,1,80,0,0,10,0,0,55,CWD - 40,45840,"Morgan, Cody",Jake Skipton
+75UM,FH,2,1,0,85,0,0,10,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FH,2,2,0,55,0,0,5,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FH,2,3,1,25,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FH,2,4,1,65,0,0,25,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FH,4,1,0,45,0,0,20,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FH,4,2,1,45,0,0,40,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FH,4,3,1,85,0,0,25,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,FH,4,4,3,90,0,0,2,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,F,2,1,1,70,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,F,2,2,1,60,0,0,10,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,F,2,3,1,90,0,0,5,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,F,2,4,0,85,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,F,4,1,1,75,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,F,4,2,2,45,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,F,4,3,0,55,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,F,4,4,1,90,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,H,2,1,1,80,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,H,2,2,1,85,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,H,2,3,25,75,0,0,25,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,H,2,4,0,80,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,H,4,1,2,85,0,0,25,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,H,4,2,0,90,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,H,4,3,1,80,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,H,4,4,1,95,0,0,0,0,0,95,,45840,"Croswell, Long, Silanskis",Jake Skipton
+75UM,BMH,3,1,1,5,0,0,0,0,3,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BMH,3,2,3,60,0,0,0,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BMH,3,3,5,25,0,0,5,0,0,80,CWD - 15,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BMH,3,4,5,15,0,0,2,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BMH,4,1,1,20,0,0,15,0,0,90,CWD - 5,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BMH,4,2,0,40,0,0,15,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BMH,4,3,1,10,0,0,5,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BMH,4,4,0,25,0,0,0,0,0,95,CWD - 3,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,1,1,3,5,0,1,1,0,0,85,CWD - 10,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,1,2,2,10,0,1,0,0,0,75,CWD - 20,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,1,3,1,15,0,1,6,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,1,4,0,20,0,0,1,0,0,95,Tree - 5,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,2,1,1,5,0,0,0,0,0,85,CWD - 10,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,2,2,0,8,0,1,0,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,2,3,1,10,1,0,0,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,2,4,-,20,0,0,0,0,0,95,Tree - 40,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,3,1,1,10,0,0,2,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,3,2,1,25,0,0,0,0,2,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,3,3,5,5,0,0,0,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,3,4,0,5,0,0,0,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,4,1,2,3,0,0,0,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,4,2,1,50,0,0,0,0,0,85,Tree - 10,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,4,3,3,10,0,0,0,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75UM,BM,4,4,3,5,0,0,0,0,0,95,,45835,"Cody, Morgan, Levi",Jake Skipton
+75M,M,1,1,1,20,0,2,0,0,0,90,CWD - 2,45834,"Morgan, Cody",Jake Skipton
+75M,M,1,2,5,0,0,0,5,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,M,1,3,0,30,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,M,1,4,2,90,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,M,3,1,1,50,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,M,3,2,0,15,0,0,25,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,M,3,3,1,5,0,0,2,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,M,3,4,1,5,0,0,15,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,MH,1,1,15,20,0,0,7,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,MH,1,2,0,25,0,0,30,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,MH,1,3,1,55,0,0,5,0,0,80,CWD - 15,45834,"Morgan, Cody",Jake Skipton
+75M,MH,1,4,5,40,0,0,20,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,MH,3,1,1,45,0,0,25,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,MH,3,2,3,25,0,0,10,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,MH,3,3,1,20,0,0,0,0,0,80,live tree ~ 15% of plot,45834,"Morgan, Cody",Jake Skipton
+75M,MH,3,4,0,50,0,0,10,0,0,80,CWD - 15,45834,"Morgan, Cody",Jake Skipton
+75UM,BMH,1,1,1,3,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75UM,BMH,1,2,1,30,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75UM,BMH,1,3,0,5,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75UM,BMH,1,4,0,10,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75UM,BMH,2,1,1,85,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75UM,BMH,2,2,1,7,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75UM,BMH,2,3,0,25,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75UM,BMH,2,4,3,40,0,1,1,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BMH,1,1,5,5,0,1,15,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BMH,1,2,5,50,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BMH,1,3,6,35,0,0,10,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BMH,1,4,3,15,0,3,10,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BMH,3,1,2,30,0,0,5,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BMH,3,2,8,35,0,0,15,0,0,70,CWD - 25,45834,"Morgan, Cody",Jake Skipton
+75M,BMH,3,3,30,30,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BMH,3,4,6,25,0,0,6,0,1,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BM,1,1,15,45,0,0,20,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BM,1,2,25,15,0,0,15,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BM,1,3,25,60,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BM,1,4,20,10,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BM,3,1,1,25,0,0,5,0,5,90,,45834,"Morgan, Cody",Jake Skipton
+75M,BM,3,2,2,70,0,0,2,0,3,90,,45834,"Morgan, Cody",Jake Skipton
+75M,BM,3,3,1,3,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,BM,3,4,1,55,0,0,3,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBM,1,1,5,20,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBM,1,2,3,5,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBM,1,3,30,5,0,0,10,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBM,1,4,15,10,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBM,3,1,40,60,0,0,20,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBM,3,2,0,55,0,0,30,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBM,3,3,5,40,0,0,7,0,30,60,,45834,"Morgan, Cody",Jake Skipton
+75M,FBM,3,4,4,35,0,0,6,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBMH,1,1,5,15,0,0,30,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBMH,1,2,5,7,0,0,3,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBMH,1,3,7,15,0,1,20,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBMH,1,4,1,25,0,1,75,0,0,80,CWD - 15,45834,"Morgan, Cody",Jake Skipton
+75M,FBMH,3,1,10,25,1,0,35,0,2,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBMH,3,2,1,45,0,0,5,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBMH,3,3,3,90,0,3,5,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FBMH,3,4,20,20,0,0,5,0,0,95,5% stump/stump sprouts,45834,"Morgan, Cody",Jake Skipton
+75M,FMH,1,1,4,85,0,0,10,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FMH,1,2,5,50,0,0,5,0,0,95,CWD - 5,45834,"Morgan, Cody",Jake Skipton
+75M,FMH,1,3,8,80,0,0,7,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FMH,1,4,15,80,0,1,5,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FMH,3,1,15,5,0,0,25,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FMH,3,2,10,10,0,0,2,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FMH,3,3,10,30,0,2,2,0,0,75,two live trees ~ 20% of plot,45834,"Morgan, Cody",Jake Skipton
+75M,FMH,3,4,25,20,0,0,3,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FM,1,1,10,25,0,0,2,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FM,1,2,20,15,0,0,10,0,0,90,,45834,"Morgan, Cody",Jake Skipton
+75M,FM,1,3,5,5,0,0,0,0,0,80,CWD - 15,45834,"Morgan, Cody",Jake Skipton
+75M,FM,1,4,3,50,0,0,10,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FM,3,1,15,5,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FM,3,2,0,5,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FM,3,3,3,7,0,0,15,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,FM,3,4,3,15,0,0,0,0,0,95,,45834,"Morgan, Cody",Jake Skipton
+75M,B,2,1,1,50,0,2,0,0,25,70,Skid trail,45833,"Croswell, Knapp",Jake Skipton
+75M,B,2,2,0,75,0,0,15,0,0,90,,45833,"Croswell, Knapp",Jake Skipton
+75M,B,2,3,10,65,0,0,15,0,0,95,Skid trail,45833,"Croswell, Knapp",Jake Skipton
+75M,B,2,4,1,55,0,0,5,0,20,80,tree - 10,45833,"Croswell, Knapp",Jake Skipton
+75M,B,4,1,1,60,0,0,0,0,5,60,,45833,"Croswell, Knapp",Jake Skipton
+75M,B,4,2,2,70,0,0,10,0,5,70,,45833,"Croswell, Knapp",Jake Skipton
+75M,B,4,3,1,50,0,0,20,0,0,90,,45833,"Croswell, Knapp",Jake Skipton
+75M,B,4,4,1,50,0,0,5,0,5,80,CWD - 10,45833,"Croswell, Knapp",Jake Skipton
+75M,F,2,1,1,60,0,0,25,0,0,90,,45833,"Croswell, Knapp",Jake Skipton
+75M,F,2,2,10,55,0,0,30,0,0,90,,45833,"Croswell, Knapp",Jake Skipton
+75M,F,2,3,0,45,0,0,10,0,0,90,Edge of skid trail,45833,"Croswell, Knapp",Jake Skipton
+75M,F,2,4,0,60,0,2,0,0,0,90,,45833,"Croswell, Knapp",Jake Skipton
+75M,F,4,1,0,75,0,0,10,0,0,90,Skid trail,45833,"Croswell, Knapp",Jake Skipton
+75M,F,4,2,20,70,0,0,15,0,0,85,Skid trail,45833,"Croswell, Knapp",Jake Skipton
+75M,F,4,3,2,15,0,0,10,0,0,60,Skid trail,45833,"Croswell, Knapp",Jake Skipton
+75M,F,4,4,3,75,0,0,10,0,0,90,CWD - 5,45833,"Croswell, Knapp",Jake Skipton
+75M,BMH,2,1,10,60,0,0,40,0,0,90,,45833,"Croswell, Knapp",Jake Skipton
+75M,BMH,2,2,15,50,0,0,20,0,5,90,,45833,"Croswell, Knapp",Jake Skipton
+75M,BMH,2,3,5,85,0,0,5,0,0,80,,45833,"Croswell, Knapp",Jake Skipton
+75M,BMH,2,4,5,25,0,0,15,0,0,95,,45833,"Croswell, Knapp",Jake Skipton
+75M,BMH,4,1,1,15,0,0,2,0,0,50,Moss 50,45833,"Croswell, Knapp",Jake Skipton
+75M,BMH,4,2,3,70,0,0,15,0,0,90,,45833,"Croswell, Knapp",Jake Skipton
+75M,BMH,4,3,1,25,0,2,40,0,0,95,,45833,"Croswell, Knapp",Jake Skipton
+75M,BMH,4,4,1,20,0,0,5,0,0,90,CWD - 5,45833,"Croswell, Knapp",Jake Skipton
+75M,FMH,2,1,25,65,0,0,5,0,0,90,,45834,Croswell,Jake Skipton
+75M,FMH,2,2,5,40,0,0,10,0,0,90,,45834,Croswell,Jake Skipton
+75M,FMH,2,3,15,70,0,0,10,0,0,90,,45834,Croswell,Jake Skipton
+75M,FMH,2,4,35,25,0,3,20,0,0,90,,45834,Croswell,Jake Skipton
+75M,FMH,4,1,2,50,0,0,2,0,0,90,CWD - 2,45834,Croswell,Jake Skipton
+75M,FMH,4,2,15,30,0,1,25,0,0,90,,45834,Croswell,Jake Skipton
+75M,FMH,4,3,20,20,0,1,10,0,0,90,,45834,Croswell,Jake Skipton
+75M,FMH,4,4,10,25,0,0,15,0,0,85,Tree 10,45834,Croswell,Jake Skipton
+75M,FM,2,1,45,50,0,0,25,0,0,90,CWD - 10,45834,Croswell,Jake Skipton
+75M,FM,2,2,5,15,0,0,0,5,0,70,Skid trail,45834,Croswell,Jake Skipton
+75M,FM,2,3,5,50,0,0,2,0,0,80,stump 5,45834,Croswell,Jake Skipton
+75M,FM,2,4,15,15,0,2,2,0,0,90,,45834,Croswell,Jake Skipton
+75M,FM,4,1,60,20,0,0,5,0,0,90,,45834,Croswell,Jake Skipton
+75M,FM,4,2,40,25,0,0,0,0,0,90,,45834,Croswell,Jake Skipton
+75M,FM,4,3,25,20,0,0,0,0,0,90,,45834,Croswell,Jake Skipton
+75M,FM,4,4,5,20,0,0,10,0,10,80,,45834,Croswell,Jake Skipton
+75M,M,2,1,1,30,0,0,10,0,0,90,,45834,Croswell,Jake Skipton
+75M,M,2,2,1,25,0,0,0,0,10,80,,45834,Croswell,Jake Skipton
+75M,M,2,3,4,30,0,0,0,0,15,80,,45834,Croswell,Jake Skipton
+75M,M,2,4,5,10,0,0,5,0,0,90,,45834,Croswell,Jake Skipton
+75M,M,4,1,5,20,0,0,3,0,5,85,,45834,Croswell,Jake Skipton
+75M,M,4,2,1,25,0,0,20,0,0,90,,45834,Croswell,Jake Skipton
+75M,M,4,3,1,50,0,2,5,0,0,60,Tree 20,45834,Croswell,Jake Skipton
+75M,M,4,4,1,20,0,0,0,0,0,90,,45834,Croswell,Jake Skipton
+75M,BM,2,1,10,25,0,0,20,0,2,90,,45834,"Croswell, Knapp",Jake Skipton
+75M,BM,2,2,25,15,0,0,2,0,0,80,CWD - 15,45834,"Croswell, Knapp",Jake Skipton
+75M,BM,2,3,45,10,0,0,1,0,0,90,,45834,"Croswell, Knapp",Jake Skipton
+75M,BM,2,4,5,50,0,0,10,0,0,60,,45834,"Croswell, Knapp",Jake Skipton
+75M,BM,4,1,10,50,0,2,0,0,0,90,,45834,"Croswell, Knapp",Jake Skipton
+75M,BM,4,2,2,40,0,1,20,0,5,40,,45834,"Croswell, Knapp",Jake Skipton
+75M,BM,4,3,1,60,0,0,15,0,0,80,,45834,"Croswell, Knapp",Jake Skipton
+75M,BM,4,4,8,40,0,0,10,0,0,70,,45834,"Croswell, Knapp",Jake Skipton
+75M,FBM,2,1,10,20,0,2,15,0,0,90,,45834,"Croswell, Knapp",Jake Skipton
+75M,FBM,2,2,10,30,0,0,15,0,0,90,,45834,"Croswell, Knapp",Jake Skipton
+75M,FBM,2,3,0,15,0,0,3,0,0,90,CWD - 2,45834,"Croswell, Knapp",Jake Skipton
+75M,FBM,2,4,25,15,0,0,0,0,0,95,,45834,"Croswell, Knapp",Jake Skipton
+75M,FBM,4,1,30,40,0,1,0,0,0,90,,45834,"Croswell, Knapp",Jake Skipton
+75M,FBM,4,2,15,50,0,0,0,0,0,60,Tree - 20,45834,"Croswell, Knapp",Jake Skipton
+75M,FBM,4,3,5,10,0,0,0,0,0,85,CWD - 15,45834,"Croswell, Knapp",Jake Skipton
+75M,FBM,4,4,10,10,0,0,5,0,0,95,,45834,"Croswell, Knapp",Jake Skipton
+75M,FBMH,2,1,5,55,0,0,20,0,0,95,,45834,"Croswell, Knapp",Jake Skipton
+75M,FBMH,2,2,5,65,0,0,40,0,0,90,CWD - 5,45834,"Croswell, Knapp",Jake Skipton
+75M,FBMH,2,3,20,25,0,0,0,0,0,95,CWD - 3,45834,"Croswell, Knapp",Jake Skipton
+75M,FBMH,2,4,2,15,0,1,10,0,0,60,,45834,"Croswell, Knapp",Jake Skipton
+75M,FBMH,4,1,2,65,0,1,5,0,0,90,,45834,"Croswell, Knapp",Jake Skipton
+75M,FBMH,4,2,2,65,0,0,25,0,0,90,,45834,"Croswell, Knapp",Jake Skipton
+75M,FBMH,4,3,1,70,0,1,15,0,0,60,Tree - 10,45834,"Croswell, Knapp",Jake Skipton
+75M,FBMH,4,4,10,50,0,2,40,0,0,90,,45834,"Croswell, Knapp",Jake Skipton
+75M,FH,1,1,10,85,0,0,25,0,0,80,CWD - 15,45833,"Morgan, Cody",Jake Skipton
+75M,FH,1,2,10,90,0,1,25,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,FH,1,3,20,95,0,0,20,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,FH,1,4,0,0,80,7,1,0,3,45,,45833,"Morgan, Cody",Jake Skipton
+75M,FH,3,1,20,80,0,0,7,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,FH,3,2,7,95,0,0,0,0,0,80,CWD - 15,45833,"Morgan, Cody",Jake Skipton
+75M,FH,3,3,0,95,0,0,7,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,FH,3,4,25,55,0,0,3,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,B,1,1,25,95,0,2,4,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,B,1,2,30,75,0,0,5,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,B,1,3,0,75,0,0,3,0,10,85,,45833,"Morgan, Cody",Jake Skipton
+75M,B,1,4,1,85,0,0,10,0,0,75,,45833,"Morgan, Cody",Jake Skipton
+75M,B,3,1,5,70,0,0,10,0,0,90,CWD - 7,45833,"Morgan, Cody",Jake Skipton
+75M,B,3,2,25,95,0,0,10,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,B,3,3,5,75,0,0,3,0,0,85,tree take up 10% of plot,45833,"Morgan, Cody",Jake Skipton
+75M,B,3,4,1,60,0,0,20,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,F,1,1,1,80,0,5,60,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,F,1,2,1,60,0,2,35,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,F,1,3,1,75,0,1,15,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,F,1,4,1,55,0,1,25,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,F,3,1,3,90,0,4,20,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,F,3,2,10,70,0,0,15,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,F,3,3,7,15,0,0,30,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,F,3,4,1,95,0,0,50,0,0,95,,45833,"Morgan, Cody",Jake Skipton
+75M,FB,1,1,1,60,0,0,2,15,0,70,,45832,"Morgan, Cody",Jake Skipton
+75M,FB,1,2,2,35,0,0,15,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FB,1,3,0,90,0,0,7,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FB,1,4,6,85,0,0,20,0,0,90,CWD - 4,45832,"Morgan, Cody",Jake Skipton
+75M,FB,3,1,0,95,0,0,5,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FB,3,2,0,30,0,0,3,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FB,3,3,1,85,0,0,5,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FB,3,4,0,70,0,0,10,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,BH,1,1,50,15,0,0,0,0,0,90,CWD - 10,45832,"Morgan, Cody",Jake Skipton
+75M,BH,1,2,65,3,0,0,8,0,1,95,,45832,"Morgan, Cody",Jake Skipton
+75M,BH,1,3,45,20,0,0,0,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,BH,1,4,30,70,0,0,0,0,0,95,CWD - 2,45832,"Morgan, Cody",Jake Skipton
+75M,BH,3,1,5,75,0,0,7,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,BH,3,2,10,35,0,1,6,0,5,90,CWD - 4,45832,"Morgan, Cody",Jake Skipton
+75M,BH,3,3,2,70,0,0,10,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,BH,3,4,10,15,0,5,25,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FBH,1,1,10,80,1,0,45,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FBH,1,2,4,95,0,0,10,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FBH,1,3,1,70,0,0,5,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FBH,1,4,1,85,0,1,10,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FBH,3,1,3,25,0,0,1,5,6,40,CWD - 5,45832,"Morgan, Cody",Jake Skipton
+75M,FBH,3,2,5,90,0,2,20,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FBH,3,3,5,90,0,0,1,6,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,FBH,3,4,2,50,1,0,15,0,1,75,,45832,"Morgan, Cody",Jake Skipton
+75M,BH,2,1,0,60,0,0,5,0,0,90,,45833,"Knapp, Croswell",Jake Skipton
+75M,BH,2,2,5,50,0,1,5,0,0,95,,45833,"Knapp, Croswell",Jake Skipton
+75M,BH,2,3,5,55,0,5,15,0,0,95,,45833,"Knapp, Croswell",Jake Skipton
+75M,BH,2,4,2,65,0,0,0,0,0,95,,45833,"Knapp, Croswell",Jake Skipton
+75M,BH,4,1,4,55,0,0,5,0,0,95,,45833,"Knapp, Croswell",Jake Skipton
+75M,BH,4,2,7,25,0,3,1,0,2,85,,45833,"Knapp, Croswell",Jake Skipton
+75M,BH,4,3,50,15,0,0,0,0,0,5,,45833,"Knapp, Croswell",Jake Skipton
+75M,BH,4,4,20,60,0,0,5,0,0,85,,45833,"Knapp, Croswell",Jake Skipton
+75M,FBH,2,1,10,40,0,0,10,0,0,90,,45833,"Knapp, Croswell",Jake Skipton
+75M,FBH,2,2,10,90,0,0,0,0,0,85,,45833,"Knapp, Croswell",Jake Skipton
+75M,FBH,2,3,10,70,0,0,3,0,0,90,,45833,"Knapp, Croswell",Jake Skipton
+75M,FBH,2,4,20,95,0,0,0,0,0,85,,45833,"Knapp, Croswell",Jake Skipton
+75M,FBH,4,1,15,80,0,0,25,0,0,90,,45833,"Knapp, Croswell",Jake Skipton
+75M,FBH,4,2,0,70,0,2,4,0,0,90,,45833,"Knapp, Croswell",Jake Skipton
+75M,FBH,4,3,1,95,0,0,5,0,0,80,,45833,"Knapp, Croswell",Jake Skipton
+75M,FBH,4,4,25,70,0,0,3,0,0,90,Stump - 5,45833,"Knapp, Croswell",Jake Skipton
+75M,FH,2,1,3,85,0,0,20,0,0,95,,45833,"Knapp, Croswell",Jake Skipton
+75M,FH,2,2,20,80,0,0,3,0,0,90,,45833,"Knapp, Croswell",Jake Skipton
+75M,FH,2,3,5,95,0,0,5,0,0,90,,45833,"Knapp, Croswell",Jake Skipton
+75M,FH,2,4,3,90,0,0,3,0,0,90,,45833,"Knapp, Croswell",Jake Skipton
+75M,FH,4,1,15,80,0,0,1,0,0,90,Stump - 5,45833,"Knapp, Croswell",Jake Skipton
+75M,FH,4,2,1,25,25,1,0,0,2,80,in skid road,45833,"Knapp, Croswell",Jake Skipton
+75M,FH,4,3,2,1,1,2,0,5,5,60,in skid road,45833,"Knapp, Croswell",Jake Skipton
+75M,FH,4,4,35,85,0,0,5,0,0,90,,45833,"Knapp, Croswell",Jake Skipton
+33UM,FBMH,3,1,2,8,0,1,7,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,FBMH,3,2,2,3,0,3,0,0,0,65,CWD - 30,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,FBMH,3,3,1,4,0,1,0,0,0,80,CWD - 15,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,FBMH,3,4,0,5,0,1,0,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,FBM,1,1,4,0,0,3,0,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,FBM,1,2,1,7,0,3,0,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,FBM,1,3,1,7,0,4,0,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,FBM,1,4,1,3,0,2,0,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,FBM,3,1,3,4,0,2,0,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,FBM,3,2,1,10,0,3,5,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,FBM,3,3,1,5,0,2,0,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,FBM,3,4,0,6,0,1,0,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BM,1,1,0,2,0,1,0,0,20,75,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BM,1,2,0,1,0,0,0,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BM,1,3,0,30,0,1,0,0,0,90,Tree - 10     CWD - 3,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BM,1,4,0,2,0,0,2,0,1,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BM,3,1,0,3,0,1,0,0,0,90,Stump/root - 7,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BM,3,2,0,4,0,0,0,0,2,80,Tree - 10,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BM,3,3,0,5,0,2,0,0,3,90,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BM,3,4,0,3,0,1,0,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BMH,1,1,0,3,0,1,3,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BMH,1,2,1,4,0,0,1,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BMH,1,3,1,5,0,0,0,0,0,80,15,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BMH,1,4,0,3,0,0,0,0,0,95,,45826,"Croswell, Hill, Long",Jake Skipton
+33UM,BMH,3,1,0,25,0,1,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,BMH,3,2,2,10,0,0,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,BMH,3,3,1,15,0,0,0,0,5,90,CWD - 1,45827,"Croswell, Long",Jake Skipton
+33UM,BMH,3,4,4,2,0,15,0,0,0,75,CWD - 20,45827,"Croswell, Long",Jake Skipton
+33UM,MH,1,1,0,5,0,1,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,MH,1,2,2,65,0,1,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,MH,1,3,1,3,0,1,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,MH,1,4,0,2,0,1,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,MH,3,1,1,3,0,2,0,0,0,15,Tree - 80,45827,"Croswell, Long",Jake Skipton
+33UM,MH,3,2,1,8,0,3,0,0,0,85,CWD - 10,45827,"Croswell, Long",Jake Skipton
+33UM,MH,3,3,2,2,0,3,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,MH,3,4,3,15,0,0,0,0,15,80,,45827,"Croswell, Long",Jake Skipton
+33UM,M,1,1,3,3,0,1,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,M,1,2,0,2,0,1,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,M,1,3,1,3,0,0,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,M,1,4,0,2,0,2,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,M,3,1,1,20,0,1,15,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,M,3,2,-,5,0,10,1,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,M,3,3,1,25,0,1,15,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,M,3,4,0,25,0,1,25,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,FBM,4,1,1,3,0,5,15,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBM,4,2,1,15,0,10,5,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBM,4,3,0,3,0,2,0,0,1,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBM,4,4,1,25,0,3,1,0,0,95,CWD - 5,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BM,2,1,1,2,0,2,2,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BM,2,2,0,15,0,0,0,0,1,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BM,2,3,0,3,0,0,2,0,5,90,CWD - 15,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BM,2,4,0,4,0,0,0,0,1,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BM,4,1,0,5,0,0,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BM,4,2,0,5,0,0,10,0,0,90,CWD - 10,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BM,4,3,0,3,0,2,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BM,4,4,3,20,0,10,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BMH,2,1,0,1,0,0,0,0,0,90,CWD - 10,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BMH,2,2,1,1,0,0,0,0,1,90,CWD - 10,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BMH,2,3,0,1,0,1,0,0,0,90,CWD - 5,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BMH,2,4,2,5,0,2,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BMH,4,1,1,3,0,3,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BMH,4,2,1,1,0,0,5,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BMH,4,3,0,2,0,1,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,BMH,4,4,1,3,0,10,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,MH,2,1,0,2,0,10,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,MH,2,2,1,5,0,5,0,0,0,90,CWD - 10,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,MH,2,3,0,2,0,0,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,MH,2,4,0,20,0,0,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,2,1,0,8,0,1,1,0,1,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,2,2,4,5,0,2,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,2,3,5,1,0,0,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,2,4,2,1,0,1,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,2,1,0,1,0,0,0,0,0,95,CWD - 10,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,2,2,0,1,0,0,0,0,0,95,CWD - 5,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,2,3,1,1,0,0,0,0,1,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,2,4,2,2,0,2,0,0,0,90,CWD - 10,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,4,1,0,15,0,0,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,4,2,5,3,0,0,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,4,3,0,2,0,1,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,4,4,2,25,0,2,3,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,2,1,5,15,0,5,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,2,2,1,3,0,2,0,0,0,90,CWD - 5,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,2,3,1,3,0,2,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,2,4,2,3,0,2,0,0,0,90,Tree - 10,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,4,1,0,1,0,0,0,0,0,95,CWD - 10,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,4,2,4,5,0,1,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,4,3,0,1,0,2,0,0,0,95,CWD - 10,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,4,4,0,1,0,2,0,0,3,90,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBM,2,1,1,15,0,2,10,0,0,90,CWD - 5,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBM,2,2,0,25,0,2,0,0,0,90,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBM,2,3,0,5,0,2,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBM,2,4,2,40,0,10,0,0,0,90,CWD - 10,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,1,1,1,1,0,5,1,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,1,2,0,2,0,3,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,1,3,1,2,0,1,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,1,4,1,10,0,3,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,3,1,0,2,0,0,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,3,2,0,1,0,2,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,3,3,0,1,0,0,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,3,4,1,1,0,1,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,4,1,1,1,0,2,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,4,2,0,2,0,0,0,0,0,90,CWD - 3,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,4,3,0,1,0,10,3,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FM,4,4,1,1,0,1,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,1,1,1,1,0,1,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,1,2,0,3,0,4,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,1,3,0,3,0,0,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,1,4,1,2,0,0,0,0,0,85,CWD - 10,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,3,1,0,2,0,0,0,0,0,90,CWD - 6,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,3,2,1,6,0,0,0,0,0,90,Dead tree - 5,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,3,3,0,1,0,3,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FMH,3,4,4,15,0,1,3,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,1,1,1,3,0,5,0,0,0,75,CWD - 20,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,1,2,1,10,0,3,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,1,3,1,1,0,10,0,0,0,95,CWD - 2,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBMH,1,4,1,1,0,10,0,0,0,95,,45826,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,1,1,5,75,0,0,30,0,0,90,CWD - 8,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,1,2,3,45,0,0,20,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,1,3,2,75,0,0,2,0,0,90,CWD - 2,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,1,4,0,70,0,0,4,0,1,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,3,1,0,75,0,2,20,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,3,2,5,60,0,1,2,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,3,3,5,80,0,5,8,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,3,4,0,100,0,0,25,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,2,1,5,50,0,0,2,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,2,2,5,65,0,0,15,0,0,75,CWD - 20,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,2,3,4,60,0,0,15,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,2,4,5,65,0,0,15,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,4,1,3,85,0,1,0,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,4,2,0,90,0,0,0,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,4,3,0,95,0,0,1,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,4,4,8,75,0,10,0,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,B,2,1,15,75,0,0,20,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,B,2,2,3,80,0,5,25,0,0,90,CWD - 5,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,B,2,3,1,85,0,5,3,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,B,2,4,8,55,0,2,5,0,0,90,CWD - 5,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,B,4,1,10,65,0,2,5,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,B,4,2,7,70,0,5,20,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,B,4,3,7,45,0,0,15,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,B,4,4,0,60,0,1,10,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,2,1,2,90,0,0,50,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,2,2,6,50,0,2,10,0,0,85,CWD - 7,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,2,3,8,75,0,1,5,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,2,4,3,85,0,15,35,0,0,90,CWD - 5,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,4,1,3,75,0,1,20,0,3,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,4,2,0,90,0,20,5,0,0,80,CWD - 15,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,4,3,2,85,0,3,15,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FBH,4,4,6,95,0,2,7,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FB,1,1,2,90,0,1,5,0,1,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FB,1,2,5,85,0,0,5,0,1,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FB,1,3,0,65,0,0,0,0,0,90,CWD - 15,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FB,1,4,0,95,0,0,1,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FB,3,1,2,55,0,2,65,0,0,90,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FB,3,2,0,60,0,0,25,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FB,3,3,0,50,0,0,25,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,FB,3,4,2,50,0,0,70,0,0,95,,45824,"Croswell, Long, Hill",Jake Skipton
+33UM,BH,1,1,1,50,0,0,20,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,1,2,0,80,0,0,0,0,0,95,CWD - 3,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,1,3,0,90,0,3,1,0,0,95,CWD - 3,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,1,4,70,90,0,1,7,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,2,1,5,20,1,0,35,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,2,2,2,45,0,1,0,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,2,3,0,65,0,0,30,0,0,50,CWD - 40,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,2,4,1,50,0,0,3,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,3,1,6,85,0,0,15,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,3,2,1,85,0,0,40,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,3,3,1,65,0,0,18,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,3,4,1,80,0,0,15,0,0,95,CWD - 1-,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,4,1,8,90,0,1,5,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,4,2,10,80,0,0,1,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,4,3,0,75,0,0,30,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,BH,4,4,15,65,0,0,25,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,B,1,1,2,60,1,0,50,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,B,1,2,5,75,5,3,5,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,B,1,3,10,50,2,0,10,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,B,1,4,7,50,0,0,10,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,B,3,1,25,50,2,2,30,0,0,90,CWD - 10,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,B,3,2,2,35,0,0,2,0,0,90,CWD - 10,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,B,3,3,15,55,1,1,5,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33UM,B,3,4,20,60,0,5,30,0,0,95,,45820,"Croswell, Emel, Cody",Jake Skipton
+33M,M,1,1,0,2,0,0,1,0,0,95,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,1,2,1,2,0,0,15,0,0,95,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,1,3,1,5,0,2,5,0,0,90,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,1,4,0,3,0,0,5,0,0,90,Logs - 10,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,2,2,1,2,0,2,15,0,0,95,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,2,1,1,1,0,0,20,0,0,90,CWD - 10,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,2,3,1,2,0,0,0,0,0,100,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,2,4,1,1,0,1,1,0,0,80,CWD - 15,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,3,1,0,1,0,0,0,0,2,95,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,3,2,1,1,0,0,5,0,5,80,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,3,3,3,5,0,0,50,0,0,90,CWD - 5,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,3,4,1,5,0,1,25,0,0,95,CWD - 5,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,4,1,0,35,0,2,0,0,40,50,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,4,2,3,10,0,1,5,0,0,90,Stump - 5,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,4,3,2,3,0,3,5,0,0,90,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,4,4,1,2,0,0,5,0,0,95,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,M,1,1,3,60,0,0,0,0,0,95,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,F,1,2,1,20,0,1,0,0,0,95,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,F,1,3,1,75,0,0,20,0,0,95,CWD - 5,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,F,1,4,3,45,0,0,0,0,0,90,Log - 30,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,F,2,1,2,75,0,0,0,0,0,90,Log - 10,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,F,2,2,3,75,0,0,3,0,0,90,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,F,2,3,1,65,0,0,0,0,0,90,Log - 5,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,F,2,4,0,45,0,4,0,0,0,90,Log - 10,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,F,3,1,3,60,0,5,0,0,0,95,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,F,3,2,0,75,0,4,0,0,0,90,,45812,"Emel, Croswell, Knapp",Jake Skipton
+33M,FMH,1,1,0,15,0,4,0,0,3,90,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,1,2,0,2,0,0,3,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,1,3,1,1,0,0,0,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,1,4,1,2,0,0,0,0,0,90,CWD - 9,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,2,1,7,5,0,0,20,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,2,2,1,10,0,2,45,0,0,95,CWD - 3,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,2,3,1,15,0,0,30,0,0,80,CWD - 20,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,2,4,0,85,0,0,15,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,3,1,3,20,1,2,20,0,5,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,3,2,2,6,0,0,0,0,0,95,CWD - 5,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,3,3,1,3,0,3,5,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,3,4,3,2,1,0,0,0,1,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,4,1,2,5,0,0,1,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,4,2,0,5,0,0,0,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,4,3,1,3,0,2,0,0,0,90,CWD - 10,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FMH,4,4,1,5,1,5,0,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,1,1,1,5,0,10,1,0,0,95,CWD - 3,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,1,2,0,6,0,2,15,0,80,50,Big rock,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,1,3,0,35,0,0,0,0,5,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,1,4,0,25,0,2,0,0,35,30,CWD - 15,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,2,1,0,1,0,0,99,0,5,15,"dead, laying ferns",45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,2,2,1,1,0,0,80,0,10,90,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,2,3,2,19,0,2,40,0,3,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,2,4,0,15,0,0,60,0,55,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,3,1,3,80,0,4,0,0,0,85,CWD - 15,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,3,2,0,3,0,10,0,0,5,90,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,F,3,3,0,85,0,4,0,0,0,85,Log - 10,45813,"Knapp, Croswell",Jake Skipton
+33M,F,3,4,2,85,0,10,5,0,0,80,Log - 10,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,1,1,0,2,0,3,0,0,0,90,CWD - 5,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,1,2,1,2,0,4,0,0,0,95,CWD - 4,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,1,3,1,2,1,1,0,0,0,95,,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,1,4,3,10,0,0,0,0,0,80,Stump - 20,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,2,1,2,10,0,1,0,0,0,90,,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,2,2,0,1,0,0,0,0,0,90,Stump - 10,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,2,3,3,30,0,2,1,0,0,85,Log - 10,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,2,4,1,6,0,2,0,0,0,80,"Tree - 15, CWD - 5",45813,"Knapp, Croswell",Jake Skipton
+33M,FM,3,1,0,2,0,0,3,2,0,90,,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,3,2,1,10,0,0,10,0,0,80,Stump - 10,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,3,3,0,1,1,0,0,0,0,95,,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,3,4,1,3,0,0,5,0,0,90,,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,4,1,1,4,0,0,3,0,0,90,,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,4,2,1,8,0,0,10,0,0,90,,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,4,3,2,3,0,2,3,0,0,90,,45813,"Knapp, Croswell",Jake Skipton
+33M,FM,4,4,0,1,0,0,0,0,0,100,,45813,"Knapp, Croswell",Jake Skipton
+33M,F,4,1,5,50,3,0,0,0,0,90,,45813,"Knapp, Croswell",Jake Skipton
+33M,F,4,2,0,90,0,10,1,0,0,90,,45813,"Knapp, Croswell",Jake Skipton
+33M,F,4,3,1,60,0,1,0,0,0,80,Log - 20,45813,"Knapp, Croswell",Jake Skipton
+33M,F,4,4,1,80,0,0,2,0,0,90,,45813,"Knapp, Croswell",Jake Skipton
+33M,MH,3,3,0,2,0,3,0,0,2,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,3,4,0,1,0,2,0,0,3,80,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,4,1,0,3,0,2,0,0,2,90,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,4,2,0,15,0,3,0,0,4,90,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,4,3,1,15,0,1,0,0,3,90,CWD - 5,45817,"Croswell, Long, Emel",Jake Skipton
+33M,MH,4,4,0,3,0,1,0,0,0,90,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,1,1,0,5,0,2,10,0,0,90,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,1,2,3,5,0,1,75,0,10,90,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,1,3,0,3,0,1,5,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,1,4,0,3,0,3,0,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,2,1,0,35,0,1,0,0,0,90,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,2,2,0,3,0,3,2,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,2,3,0,55,0,5,25,0,10,80,CWD - 5,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,2,4,0,1,0,1,20,0,5,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,3,1,1,3,0,0,50,0,0,90,CWD - 5,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,3,2,0,0,0,0,70,0,45,50,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,3,3,0,0,0,0,80,0,0,90,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,3,4,0,3,0,3,50,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,4,1,0,5,0,2,5,0,0,90,CWD - 5,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,4,2,0,10,0,0,7,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,4,3,2,15,1,0,3,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,BMH,4,4,0,3,0,1,15,0,0,95,,45817,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,1,1,3,5,0,1,0,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,1,2,2,3,0,3,4,0,1,95,CWD - 1,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,1,3,3,15,0,1,4,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,1,4,1,5,0,0,0,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,2,1,2,15,0,2,0,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,2,2,3,10,1,1,0,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,2,3,1,3,0,4,0,0,0,95,CWD - 1,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,2,4,1,2,0,1,0,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,3,1,0,10,0,5,10,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,3,2,3,50,0,10,0,0,3,85,Large Quemon takes up 25% of plot,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,3,3,0,4,0,1,1,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,3,4,1,20,0,0,3,0,0,50,Large Quemon takes up 45% of plot,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,4,1,3,3,0,2,4,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,4,2,2,3,0,0,3,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,4,3,2,2,0,0,2,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBMH,4,4,1,3,0,3,2,0,1,85,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,1,1,0,3,1,3,2,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,1,2,1,1,0,1,0,0,1,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,1,3,2,4,1,1,1,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,1,4,1,5,0,0,3,0,0,90,CWD - 4,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,2,1,1,3,0,1,7,0,1,95,CWD - 1,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,2,2,2,15,0,0,2,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,2,3,1,5,0,2,5,0,1,90,CWD - 4,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,2,4,1,2,0,0,1,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,3,1,1,3,0,1,5,0,0,75,CWD - 10,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,3,2,0,15,0,1,2,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,3,3,0,10,0,2,1,0,0,85,CWD - 10,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,3,4,1,6,0,0,1,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,4,1,1,1,0,1,0,0,0,95,CWD - 2,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,4,2,0,5,0,3,0,0,1,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,4,3,0,3,0,2,0,0,2,75,Stump - 20,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FBM,4,4,1,1,0,0,40,0,0,95,Root - 1,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,1,1,1,10,0,0,1,0,1,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,1,2,0,0,0,0,75,0,3,90,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,1,3,0,30,0,1,1,0,0,90,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,1,4,0,2,0,0,0,0,1,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,2,1,1,5,0,0,5,0,0,90,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,2,2,2,10,0,0,5,0,0,80,"Stump - 15, CWD - 3",45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,2,3,2,2,0,0,10,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,2,4,1,5,0,0,10,0,1,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,3,1,0,1,0,4,5,0,0,95,CWD - 1,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,3,2,5,10,0,4,5,0,0,90,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,3,3,1,10,0,0,20,0,0,85,CWD - 10,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,3,4,0,10,0,1,20,0,0,95,Root - 2,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,4,1,2,3,0,0,45,0,2,90,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,4,2,0,15,0,1,3,0,0,80,CWD - 20,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,4,3,1,7,0,0,75,0,0,95,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,BM,4,4,1,3,0,0,25,0,2,90,,45818,"Croswell, Long, Emel",Jake Skipton
+33M,FH,1,1,1,80,0,15,1,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,1,2,1,90,0,7,2,0,0,90,Slash,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,1,3,5,80,0,10,0,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,1,4,5,40,0,2,3,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,2,1,3,80,1,5,3,0,0,80,CWD - 8,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,2,2,3,75,0,1,0,0,0,85,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,2,3,5,90,0,5,8,0,0,80,CWD - 20,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,2,4,1,25,0,5,0,0,0,85,Stump - 5,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,3,1,5,80,0,0,0,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,3,2,1,25,0,0,2,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,3,3,2,80,0,0,3,0,0,90,CWD - 7,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,3,4,5,40,0,0,3,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,4,1,3,95,0,4,5,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,4,2,7,90,0,4,0,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,4,3,1,50,0,2,2,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,FH,4,4,1,50,0,3,1,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,1,1,3,15,0,2,0,0,0,90,CWD - 6,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,1,2,5,40,0,4,0,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,1,3,-,80,0,7,5,0,0,95,Stump - 2,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,1,4,-,30,20,4,15,0,0,50,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,2,1,2,90,0,0,10,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,2,2,-,-,-,2,80,0,0,80,CWD - 10,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,2,3,-,15,0,1,90,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,2,4,1,0,0,0,95,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,3,1,2,55,0,8,10,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,3,2,3,80,0,10,2,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,3,3,0,40,0,5,3,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,3,4,2,80,0,2,25,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,4,1,2,70,0,5,10,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,4,2,2,75,0,5,5,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,4,3,2,90,0,10,7,0,0,90,Stump - 1,45819,"Croswell, Long, Emel",Jake Skipton
+33M,H,4,4,0,50,0,15,10,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,1,1,3,80,0,2,0,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,1,2,0,50,0,3,0,0,0,90,CWD - 10,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,1,3,0,15,0,0,0,0,0,90,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,1,4,4,90,0,0,0,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,2,1,2,50,0,1,10,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,2,2,2,20,0,1,0,0,0,95,CWD - 5,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,2,3,2,20,15,5,3,0,0,95,CWD - 2,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,2,4,1,15,0,0,0,0,0,30,Quevel split - 80,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,3,1,1,50,0,2,0,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,3,2,1,70,0,1,0,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,3,3,4,75,0,3,0,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,3,4,1,30,0,0,0,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,4,1,0,75,0,0,0,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,4,2,0,15,0,1,50,0,0,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,4,3,2,75,0,0,2,0,2,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33M,Control,4,4,6,75,0,0,1,0,2,95,,45819,"Croswell, Long, Emel",Jake Skipton
+33UM,MH,4,1,1,1,0,1,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,MH,4,2,1,5,0,1,0,0,0,80,Tree - 20,45827,"Croswell, Long",Jake Skipton
+33UM,MH,4,3,2,2,0,1,0,0,0,85,CWD - 20,45827,"Croswell, Long",Jake Skipton
+33UM,MH,4,4,0,50,0,5,0,0,0,95,Tree - 5,45827,"Croswell, Long",Jake Skipton
+33UM,M,2,1,1,5,0,3,4,0,1,95,,45827,"Croswell, Long",Jake Skipton
+33UM,M,2,2,0,1,0,1,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,M,2,3,1,10,0,4,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,M,2,4,0,20,0,5,2,0,0,90,CWD - 5,45827,"Croswell, Long",Jake Skipton
+33UM,M,4,1,2,15,0,5,0,0,0,90,CWD - 5,45827,"Croswell, Long",Jake Skipton
+33UM,M,4,2,1,15,0,2,5,0,0,90,Stump - 5,45827,"Croswell, Long",Jake Skipton
+33UM,M,4,3,1,15,0,2,0,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,M,4,4,2,2,0,2,0,0,0,90,CWD - 2,45827,"Croswell, Long",Jake Skipton
+33UM,Control,2,1,0,85,0,0,10,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,Control,2,2,0,80,0,0,35,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,Control,2,3,1,70,0,2,0,0,0,95,Overstory tree - 2,45827,"Croswell, Long",Jake Skipton
+33UM,Control,2,4,0,50,0,0,10,0,0,90,,45827,"Croswell, Long",Jake Skipton
+33UM,Control,4,1,1,65,0,0,0,0,0,90,White pine sapling - 15,45827,"Croswell, Long",Jake Skipton
+33UM,Control,4,2,3,75,0,0,25,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,Control,4,3,10,90,0,0,50,0,0,90,,45827,"Croswell, Long",Jake Skipton
+33UM,Control,4,4,5,50,0,0,40,0,2,90,CWD - 10,45827,"Croswell, Long",Jake Skipton
+33UM,FB,2,1,0,70,0,0,20,0,0,90,,45827,"Croswell, Long",Jake Skipton
+33UM,FB,2,2,5,70,0,0,50,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,FB,2,3,0,90,0,0,10,0,0,90,,45827,"Croswell, Long",Jake Skipton
+33UM,FB,2,4,0,65,0,0,15,0,0,90,,45827,"Croswell, Long",Jake Skipton
+33UM,FB,4,1,1,70,0,2,10,0,0,90,,45827,"Croswell, Long",Jake Skipton
+33UM,FB,4,2,1,85,0,1,10,0,0,95,,45827,"Croswell, Long",Jake Skipton
+33UM,FB,4,3,2,55,0,1,10,0,1,90,,45827,"Croswell, Long",Jake Skipton
+33UM,FB,4,4,0,50,0,1,20,0,0,95,,45827,"Croswell, Long",Jake Skipton
+75M,H,1,1,5,85,0,0,10,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,1,2,20,65,0,0,0,0,0,90,,45832,"Morgan, Cody",Jake Skipton
+75M,H,1,3,1,70,0,0,20,0,0,80,CWD - 15,45832,"Morgan, Cody",Jake Skipton
+75M,H,1,4,7,75,0,0,50,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,2,1,0,90,0,0,0,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,2,2,0,95,0,0,15,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,2,3,0,25,0,0,10,0,0,75,CWD - 25,45832,"Morgan, Cody",Jake Skipton
+75M,H,2,4,0,45,0,0,10,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,3,1,1,95,0,0,10,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,3,2,45,20,0,0,10,0,1,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,3,3,0,80,0,0,0,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,3,4,0,85,0,0,2,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,4,1,35,50,0,0,8,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,4,2,3,95,0,0,5,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,4,3,4,95,0,0,6,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,H,4,4,1,90,0,0,5,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,Control,1,1,0,80,0,0,0,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,Control,1,2,0,90,0,0,5,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,Control,1,3,0,20,0,0,10,0,3,90,,45832,"Morgan, Cody",Jake Skipton
+75M,Control,1,4,0,65,0,0,30,0,3,90,,45832,"Morgan, Cody",Jake Skipton
+75M,Control,3,1,5,20,0,0,2,0,1,95,,45832,"Morgan, Cody",Jake Skipton
+75M,Control,3,2,3,85,0,0,3,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,Control,3,3,15,80,0,0,2,0,0,95,,45832,"Morgan, Cody",Jake Skipton
+75M,Control,3,4,0,70,0,0,0,0,0,95,,45832,"Morgan, Cody",Jake Skipton

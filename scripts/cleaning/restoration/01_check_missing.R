@@ -208,3 +208,69 @@ small_midstory_2025 |>
   ) |>
   filter(size_classes != "1,2") |>
   print(n = Inf)
+
+#### Seedlings ----
+
+# Load 2025 seedlings
+seedlings_2025 <- read_csv(
+  here("data", "extracted", "restoration", "2025", "vegetation_understory_seedlings.csv"),
+  col_types = cols(.default = "c")
+)
+
+# See how it was entered
+glimpse(seedlings_2025)
+
+# Standardize site, treatment, subplot, and quadrat
+seedlings_2025 <- seedlings_2025 |>
+  mutate(
+    site = str_to_upper(str_trim(Site)),
+    treatment = order_letters(Plot),
+    subplot = str_trim(Subplot),
+    quadrat = str_trim(Quadrat)
+  )
+
+# Entries that don't match a plot, subplot, or quadrat in the design
+seedlings_2025 |>
+  mutate(row = row_number()) |>
+  anti_join(
+    expected |> expand_grid(subplot = as.character(1:4), quadrat = as.character(1:4)),
+    by = c("site", "treatment", "subplot", "quadrat")
+  ) |>
+  select(row, Site, Plot, Subplot, Quadrat, Species, Count, Comments, Date, Crew) |>
+  print(n = Inf, width = Inf)
+
+# Quadrats recorded in each plot, out of 16
+expected |>
+  left_join(
+    seedlings_2025 |> distinct(site, treatment, subplot, quadrat),
+    by = c("site", "treatment")
+  ) |>
+  group_by(site, treatment) |>
+  summarise(quadrats = sum(!is.na(quadrat)), .groups = "drop") |>
+  pivot_wider(names_from = site, values_from = quadrats) |>
+  print(n = Inf)
+
+# Missing quadrats in each subplot
+expected |>
+  expand_grid(subplot = as.character(1:4), quadrat = as.character(1:4)) |>
+  anti_join(seedlings_2025, by = c("site", "treatment", "subplot", "quadrat")) |>
+  group_by(site, treatment, subplot) |>
+  summarise(missing = paste(quadrat, collapse = ","), .groups = "drop") |>
+  print(n = Inf)
+
+# Anything in the unnamed column
+seedlings_2025 |>
+  filter(!is.na(`...11`)) |>
+  select(Site, Plot, Subplot, Quadrat, Species, Count, Comments, `...11`) |>
+  print(n = Inf, width = Inf)
+
+#### Understory Cover ----
+
+# Load 2025 understory cover
+cover_2025 <- read_csv(
+  here("data", "extracted", "restoration", "2025", "vegetation_understory_cover.csv"),
+  col_types = cols(.default = "c")
+)
+
+# See how it was entered
+glimpse(cover_2025)

@@ -17,6 +17,8 @@ expected <- expand_grid(
   ) |>
   select(site, treatment)
 
+#### Overstory ----
+
 # Load 2025 overstory
 overstory_2025 <- read_csv(
   here("data", "extracted", "restoration", "2025", "vegetation_overstory.csv"),
@@ -83,4 +85,126 @@ tags_2025 |>
     highest_tag = max(tag),
     .groups = "drop"
   ) |>
+  print(n = Inf)
+
+#### Large Midstory ----
+
+# Load 2025 large midstory
+large_midstory_2025 <- read_csv(
+  here("data", "extracted", "restoration", "2025", "vegetation_large_midstory.csv"),
+  col_types = cols(.default = "c")
+)
+
+# See how it was entered
+glimpse(large_midstory_2025)
+
+# Standardize site, treatment, and subplot
+large_midstory_2025 <- large_midstory_2025 |>
+  mutate(
+    site = str_to_upper(str_trim(Site)),
+    treatment = order_letters(Plot),
+    subplot = str_trim(Subplot)
+  )
+
+# Entries that don't match any plot in the design
+large_midstory_2025 |>
+  anti_join(expected, by = c("site", "treatment")) |>
+  count(Site, Plot)
+
+# Subplots with data in each plot
+expected |>
+  left_join(large_midstory_2025, by = c("site", "treatment")) |>
+  group_by(site, treatment) |>
+  summarise(
+    subplots = paste(sort(unique(subplot)), collapse = ","),
+    .groups = "drop"
+  ) |>
+  pivot_wider(names_from = site, values_from = subplots) |>
+  print(n = Inf)
+
+# Stems per plot
+large_midstory_2025 |>
+  count(site, treatment) |>
+  pivot_wider(names_from = site, values_from = n) |>
+  print(n = Inf)
+
+# Load 2026 large midstory
+large_midstory_2026 <- read_csv(
+  here("data", "extracted", "restoration", "2026", "vegetation_large_midstory.csv"),
+  col_types = cols(.default = "c")
+) |>
+  rename_with(str_to_lower)
+
+# Tags with a different plot or subplot in each year
+large_midstory_2025 |>
+  mutate(tag = as.numeric(Tag)) |>
+  filter(!is.na(tag)) |>
+  select(site, tag, plot_2025 = treatment, subplot_2025 = subplot) |>
+  inner_join(
+    large_midstory_2026 |>
+      mutate(
+        site = str_to_upper(str_trim(site)),
+        tag = as.numeric(tag),
+        plot_2026 = order_letters(plot),
+        subplot_2026 = str_remove(subplot, "\\.0$")
+      ) |>
+      filter(!is.na(tag)) |>
+      select(site, tag, plot_2026, subplot_2026),
+    by = c("site", "tag"),
+    relationship = "many-to-many"
+  ) |>
+  filter(plot_2025 != plot_2026 | subplot_2025 != subplot_2026) |>
+  group_by(site, plot_2025, subplot_2025, plot_2026, subplot_2026) |>
+  summarise(
+    trees = n(),
+    lowest_tag = min(tag),
+    highest_tag = max(tag),
+    .groups = "drop"
+  ) |>
+  print(n = Inf)
+
+#### Small Midstory ----
+
+# Load 2025 small midstory
+small_midstory_2025 <- read_csv(
+  here("data", "extracted", "restoration", "2025", "vegetation_small_midstory.csv"),
+  col_types = cols(.default = "c")
+)
+
+# See how it was entered
+glimpse(small_midstory_2025)
+
+# Standardize site, treatment, transect, and size class
+small_midstory_2025 <- small_midstory_2025 |>
+  mutate(
+    site = str_to_upper(str_trim(Site)),
+    treatment = order_letters(Plot),
+    transect = str_trim(Transect),
+    size_class = str_trim(`Size class`)
+  )
+
+# Entries that don't match any plot in the design
+small_midstory_2025 |>
+  anti_join(expected, by = c("site", "treatment")) |>
+  count(Site, Plot)
+
+# Transects with data in each plot
+expected |>
+  left_join(small_midstory_2025, by = c("site", "treatment")) |>
+  group_by(site, treatment) |>
+  summarise(
+    transects = paste(sort(unique(transect)), collapse = ","),
+    .groups = "drop"
+  ) |>
+  pivot_wider(names_from = site, values_from = transects) |>
+  print(n = Inf)
+
+# Transects without exactly size classes 1 and 2
+small_midstory_2025 |>
+  group_by(site, treatment, transect) |>
+  summarise(
+    size_classes = paste(sort(unique(size_class)), collapse = ","),
+    .groups = "drop"
+  ) |>
+  filter(size_classes != "1,2") |>
   print(n = Inf)

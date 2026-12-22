@@ -87,6 +87,9 @@ overstory_2025 <- overstory_2025 |>
       site == "75U" & tag_id == "988" ~ 8.5,
       site == "100U" & tag_id == "1908" ~ 11.9,
       site == "100U" & tag_id == "1910" ~ 10.2,
+      site == "75U" & tag_id == "1184" ~ 8.6,
+      site == "33U" & tag_id == "2563" ~ 6.6,
+      site == "100U" & tag_id == "2134" ~ 5.8,
       .default = dbh
     ),
     species = case_when(
@@ -95,3 +98,7 @@ overstory_2025 <- overstory_2025 |>
       .default = species
     )
   )
+
+# Remove a tree below the 4.5 inch overstory minimum
+overstory_2025 <- overstory_2025 |>
+  filter(!(site == "33M" & tag_id %in% "197"))

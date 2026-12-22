@@ -20,7 +20,7 @@ small_midstory_2025 <- read_csv(
     size_class = str_trim(`Size class`)
   )
 
-# Correct plot labels and transect numbers
+# Correct site and plot labels
 small_midstory_2025 <- small_midstory_2025 |>
   mutate(
     treatment = case_when(
@@ -29,11 +29,7 @@ small_midstory_2025 <- small_midstory_2025 |>
       site == "75M" & row %in% 526:529 ~ "HM",
       .default = treatment
     ),
-    transect = case_when(
-      site == "33U" & row %in% c(38:39, 53:56) ~ "3",
-      site == "33U" & row %in% 57:58 ~ "4",
-      .default = transect
-    )
+    site = if_else(row %in% 677:693, "33M", site)
   )
 
 # Mark empty size classes and convert counts

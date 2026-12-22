@@ -274,3 +274,32 @@ cover_2025 <- read_csv(
 
 # See how it was entered
 glimpse(cover_2025)
+
+# Standardize site, treatment, subplot, and quadrat
+cover_2025 <- cover_2025 |>
+  mutate(
+    row = row_number(),
+    site = str_to_upper(str_trim(Site)) |>
+      str_remove("^0+") |>
+      str_replace("UM$", "U"),
+    treatment = if_else(str_trim(Plot) == "Control", "C", order_letters(Plot)),
+    subplot = str_trim(Subplot),
+    quadrat = str_trim(Quadrat)
+  )
+
+# Labels that don't match a plot, subplot, or quadrat in the design
+cover_2025 |>
+  anti_join(
+    expected |> expand_grid(subplot = as.character(1:4), quadrat = as.character(1:4)),
+    by = c("site", "treatment", "subplot", "quadrat")
+  ) |>
+  count(Site, Plot, Subplot, Quadrat) |>
+  print(n = Inf)
+
+# Missing quadrats in each subplot
+expected |>
+  expand_grid(subplot = as.character(1:4), quadrat = as.character(1:4)) |>
+  anti_join(cover_2025, by = c("site", "treatment", "subplot", "quadrat")) |>
+  group_by(site, treatment, subplot) |>
+  summarise(missing = paste(quadrat, collapse = ","), .groups = "drop") |>
+  print(n = Inf)

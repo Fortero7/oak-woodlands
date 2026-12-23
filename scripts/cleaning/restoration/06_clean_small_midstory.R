@@ -76,3 +76,60 @@ small_midstory_2025 <- small_midstory_2025 |>
     .by = c(site, treatment, transect, size_class, species)
   ) |>
   distinct(site, treatment, transect, size_class, species, .keep_all = TRUE)
+
+#### 2026 ----
+
+# Load 2026, drop blank rows, and fill in labels that were only typed once
+small_midstory_2026 <- read_csv(
+  here("data", "extracted", "restoration", "2026", "vegetation_small_midstory.csv"),
+  col_types = cols(.default = "c")
+) |>
+  rename_with(\(x) str_replace_all(str_to_lower(x), " ", "_")) |>
+  mutate(
+    row = row_number(),
+    site = str_to_upper(str_trim(site)),
+    treatment = na_if(order_letters(plot), ""),
+    transect = str_remove(transect, "\\.0$"),
+    size_class = str_remove(size_class, "\\.0$")
+  ) |>
+  filter(if_any(matches("^(species|count)_"), \(x) !is.na(x))) |>
+  fill(site, treatment, transect)
+
+# Give each species its own row
+small_midstory_2026 <- small_midstory_2026 |>
+  select(row, site, treatment, transect, size_class, matches("^(species|count)_"), comments) |>
+  pivot_longer(
+    matches("^(species|count)_"),
+    names_to = c(".value", "entry"),
+    names_pattern = "(species|count)_(\\d)"
+  ) |>
+  mutate(
+    species = if_else(species %in% c(".", "-"), NA, species),
+    count = as.numeric(if_else(str_detect(count, "\\d"), count, NA))
+  )
+
+# Correct species codes
+small_midstory_2026 <- small_midstory_2026 |>
+  mutate(species = if_else(species %in% "amearb", "amespp", species))
+
+# Remove species that were written down with no tally
+small_midstory_2026 <- small_midstory_2026 |>
+  filter(
+    !(row == 265 & species %in% "kallat"),
+    !(row == 721 & species %in% "sasalb"),
+    !(row == 722 & species %in% "kallat")
+  )
+
+# Keep one row with a count of zero where nothing was found
+small_midstory_2026 <- small_midstory_2026 |>
+  mutate(
+    has_stems = !is.na(species) | !is.na(count),
+    empty = !any(has_stems),
+    .by = row
+  ) |>
+  filter(has_stems | (empty & entry == "1")) |>
+  mutate(
+    count = if_else(empty, 0, count),
+    assumed_empty = str_detect(coalesce(comments, ""), "not written down")
+  ) |>
+  select(-has_stems, -entry)

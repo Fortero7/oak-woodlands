@@ -1,4 +1,5 @@
 # Check restoration data for missing plots and mislabeled tags
+# Some of these checks happen in the check scripts for each data type, particularly 2026 and onward
 
 library(tidyverse)
 library(here)

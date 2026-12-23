@@ -71,3 +71,93 @@ seedlings_2025 <- seedlings_2025 |>
   group_by(site, treatment, subplot, quadrat) |>
   filter(!(empty & any(!empty))) |>
   ungroup()
+
+#### 2026 ----
+
+# Load and standardize labels
+seedlings_2026 <- read_csv(
+  here("data", "extracted", "restoration", "2026", "vegetation_understory_seedlings.csv"),
+  col_types = cols(.default = "c")
+) |>
+  rename_with(\(x) str_replace_all(str_to_lower(x), " ", "_")) |>
+  rename_with(\(x) paste0("count_", 1:6), starts_with("count")) |>
+  mutate(
+    row = row_number(),
+    site = str_to_upper(str_trim(site)),
+    treatment = order_letters(plot),
+    subplot = str_remove(subplot, "\\.0$"),
+    quadrat = str_remove(quadrat, "\\.0$")
+  )
+
+# Correct site and plot labels
+seedlings_2026 <- seedlings_2026 |>
+  mutate(
+    site = if_else(row %in% c(67:76, 535:550), "75U", site),
+    treatment = if_else(row %in% 1047:1056, "BFM", treatment)
+  )
+
+# Give each species its own row
+seedlings_2026 <- seedlings_2026 |>
+  select(row, site, treatment, subplot, quadrat, matches("^(species|count)_")) |>
+  pivot_longer(
+    matches("^(species|count)_"),
+    names_to = c(".value", "entry"),
+    names_pattern = "(species|count)_(\\d)"
+  ) |>
+  mutate(
+    species = str_to_lower(str_trim(species)),
+    species = if_else(species %in% c(".", "-"), NA, species),
+    count = as.numeric(if_else(str_detect(count, "\\d"), count, NA))
+  )
+
+# Keep one row with a count of zero for empty quadrats
+seedlings_2026 <- seedlings_2026 |>
+  mutate(
+    has_stems = !is.na(species) | !is.na(count),
+    empty = !any(has_stems),
+    .by = row
+  ) |>
+  filter(has_stems | (empty & entry == "1")) |>
+  mutate(
+    count = if_else(empty, 0, count),
+    assumed_empty = FALSE
+  ) |>
+  select(-has_stems, -entry)
+
+# Add 33M quadrats that were not written down because they were empty
+seedlings_2026 <- seedlings_2026 |>
+  bind_rows(
+    expand_grid(
+      site = "33M",
+      treatment = unique(seedlings_2026$treatment),
+      subplot = as.character(1:4),
+      quadrat = as.character(1:4)
+    ) |>
+      anti_join(seedlings_2026, by = c("site", "treatment", "subplot", "quadrat")) |>
+      mutate(count = 0, empty = TRUE, assumed_empty = TRUE)
+  )
+
+# Remove extra species entries that are not on paper
+seedlings_2026 <- seedlings_2026 |>
+  mutate(copy = row_number(), .by = c(row, species)) |>
+  filter(
+    !(row %in% 711 & species %in% "sasalb" & copy == 2),
+    !(row %in% 1020 & species %in% "quemon" & copy == 2)
+  )
+
+# Correct species and counts from paper
+seedlings_2026 <- seedlings_2026 |>
+  mutate(
+    species = if_else(species %in% "misc", "unknown", species),
+    count = case_when(
+      row == 273 & species == "acerub" ~ 2,
+      row == 321 & species == "sasalb" ~ 5,
+      .default = count
+    )
+  )
+
+# Add together counts for species listed twice in a quadrat
+seedlings_2026 <- seedlings_2026 |>
+  mutate(count = sum(count), .by = c(site, treatment, subplot, quadrat, species)) |>
+  distinct(site, treatment, subplot, quadrat, species, .keep_all = TRUE) |>
+  select(-copy)

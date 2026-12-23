@@ -5,65 +5,101 @@ library(here)
 
 source(here("scripts", "cleaning", "restoration", "04_clean_large_midstory.R"))
 
-#### 2025 ----
+# Combine years for checking
+large_midstory_check <- bind_rows(
+  `2025` = large_midstory_2025 |>
+    select(site, treatment, subplot, tag_id, species, dbh, empty, comments = Comments),
+  `2026` = large_midstory_2026 |>
+    select(site, treatment, subplot, tag_id, species, dbh, empty, comments, entry_note),
+  .id = "year"
+)
 
-# Load 2026, which hasn't been cleaned yet
-large_midstory_2026 <- read_csv(
-  here("data", "extracted", "restoration", "2026", "vegetation_large_midstory.csv"),
-  col_types = cols(.default = "c")
-) |>
-  rename_with(str_to_lower)
+# Subplots recorded in 2026
+large_midstory_check |>
+  filter(year == "2026") |>
+  summarise(
+    subplots = paste(sort(unique(subplot)), collapse = ","),
+    .by = c(site, treatment)
+  ) |>
+  pivot_wider(names_from = site, values_from = subplots) |>
+  arrange(treatment) |>
+  print(n = Inf)
 
-# Tags that aren't plain numbers
-large_midstory_2025 |>
-  filter(str_detect(tag_id, "[^0-9]")) |>
-  select(row, site, treatment, subplot, tag_id, species, dbh, Comments) |>
-  print(n = Inf, width = Inf)
-
-# Tags used more than once at a site
-large_midstory_2025 |>
+# Tags used more than once at a site in the same year
+large_midstory_check |>
   filter(!is.na(tag_id)) |>
-  group_by(site, tag_id) |>
-  filter(n() > 1) |>
-  ungroup() |>
-  arrange(site, tag_id) |>
-  select(row, site, treatment, subplot, tag_id, species, dbh, Comments) |>
+  filter(n() > 1, .by = c(year, site, tag_id)) |>
+  arrange(year, site, tag_id) |>
   print(n = Inf, width = Inf)
 
 # Species codes used in each year
-large_midstory_2025 |>
+large_midstory_check |>
   filter(!empty) |>
-  count(species, name = "trees_2025") |>
-  full_join(
-    large_midstory_2026 |> count(species, name = "trees_2026"),
-    by = "species"
-  ) |>
+  count(year, species) |>
+  pivot_wider(names_from = year, values_from = n) |>
   arrange(species) |>
   print(n = Inf)
 
 # Missing DBH, or outside 1.5 to 4.5 inches
-large_midstory_2025 |>
+large_midstory_check |>
   filter(!empty, is.na(dbh) | dbh < 1.5 | dbh > 4.5) |>
-  arrange(dbh) |>
-  select(row, site, treatment, subplot, tag_id, species, dbh, Comments) |>
+  arrange(year, site, treatment, subplot) |>
   print(n = Inf, width = Inf)
 
-# Stems that changed by more than 0.5 inches between years
-large_midstory_2025 |>
-  filter(!is.na(tag_id)) |>
-  inner_join(
-    large_midstory_2026 |>
-      mutate(
-        subplot = str_remove(subplot, "\\.0$"),
-        tag_id = str_remove(tag, "\\.0$"),
-        dbh_2026 = as.numeric(if_else(dbh %in% c("-", "."), NA, dbh))
-      ) |>
-      select(site, subplot, tag_id, species_2026 = species, dbh_2026),
-    by = c("site", "subplot", "tag_id"),
-    relationship = "many-to-many"
+# 2025 trees with no match in 2026
+large_midstory_check |>
+  filter(year == "2025", !is.na(tag_id)) |>
+  anti_join(
+    large_midstory_check |> filter(year == "2026"),
+    by = c("site", "tag_id")
   ) |>
-  mutate(change = dbh_2026 - dbh) |>
+  print(n = Inf, width = Inf)
+
+# Match trees between years
+large_midstory_matched <- inner_join(
+  large_midstory_check |>
+    filter(year == "2025", !is.na(tag_id)) |>
+    select(site, tag_id, treatment, subplot, species, dbh),
+  large_midstory_check |>
+    filter(year == "2026", !is.na(tag_id)) |>
+    select(site, tag_id, treatment, subplot, species, dbh, comments),
+  by = c("site", "tag_id"),
+  suffix = c("_2025", "_2026")
+)
+
+# Trees with a different plot, subplot, or species in each year
+large_midstory_matched |>
+  filter(
+    treatment_2025 != treatment_2026 |
+      subplot_2025 != subplot_2026 |
+      species_2025 != species_2026
+  ) |>
+  print(n = Inf, width = Inf)
+
+# Trees that changed by more than 0.5 inches between years
+large_midstory_matched |>
+  mutate(change = dbh_2026 - dbh_2025) |>
   filter(abs(change) > 0.5) |>
   arrange(change) |>
-  select(row, site, treatment, subplot, tag_id, species, species_2026, dbh, dbh_2026, change) |>
+  select(
+    site, treatment_2026, subplot_2026, tag_id, species_2026,
+    dbh_2025, dbh_2026, change, comments
+  ) |>
   print(n = Inf, width = Inf)
+
+# Plots where most trees have the same DBH in both years
+large_midstory_matched |>
+  filter(!is.na(dbh_2025), !is.na(dbh_2026)) |>
+  summarise(
+    trees = n(),
+    same_dbh = sum(near(dbh_2025, dbh_2026)),
+    .by = c(site, treatment_2026)
+  ) |>
+  filter(trees >= 3, same_dbh / trees > 0.5) |>
+  arrange(desc(same_dbh / trees)) |>
+  print(n = Inf)
+
+# 33U B subplot 1 in both years
+large_midstory_matched |>
+  filter(site == "33U", treatment_2026 == "B", subplot_2026 == "1") |>
+  select(tag_id, species_2026, dbh_2025, dbh_2026)

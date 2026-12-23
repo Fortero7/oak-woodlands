@@ -193,6 +193,16 @@ overstory_2026 <- overstory_2026 |>
     !(site == "100U" & tag_id %in% "2185")
   )
 
+# Add dead trees with no tags that were missed during data entry
+overstory_2026 <- overstory_2026 |>
+  bind_rows(
+    tribble(
+      ~site, ~treatment, ~species, ~dbh, ~comments,
+      "33U", "BH", "quemon", 6.8, "dead",
+      "33U", "BH", "unknown", 13.6, "dead"
+    )
+  )
+
 # Correct a species typo
 overstory_2026 <- overstory_2026 |>
   mutate(species = if_else(species %in% "my", "nyssyl", species))

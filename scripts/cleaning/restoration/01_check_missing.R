@@ -303,3 +303,15 @@ expected |>
   group_by(site, treatment, subplot) |>
   summarise(missing = paste(quadrat, collapse = ","), .groups = "drop") |>
   print(n = Inf)
+
+
+#### Duff Depth ----
+
+# Load 2025 duff depth
+duff_depth_2025 <- read_csv(
+  here("data", "extracted", "restoration", "2025", "vegetation_duff_depth.csv"),
+  col_types = cols(.default = "c")
+)
+
+# See how it was entered
+glimpse(duff_depth_2025)

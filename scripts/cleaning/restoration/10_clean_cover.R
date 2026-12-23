@@ -64,3 +64,44 @@ cover_2025 <- cover_2025 |>
       .default = NA
     )
   )
+
+#### 2026 ----
+
+# Load and standardize labels
+cover_2026 <- read_csv(
+  here("data", "extracted", "restoration", "2026", "vegetation_understory_cover.csv"),
+  col_types = cols(.default = "c")
+) |>
+  rename_with(\(x) str_replace_all(str_to_lower(x), " ", "_")) |>
+  mutate(
+    row = row_number(),
+    site = str_to_upper(str_trim(site)),
+    treatment = order_letters(plot),
+    subplot = str_remove(subplot, "\\.0$"),
+    quadrat = str_remove(quadrat, "\\.0$")
+  )
+
+# Remove quadrats that were not sampled
+cover_2026 <- cover_2026 |>
+  filter(!row %in% c(79:82, 645:660))
+
+# Correct plot and quadrat labels
+cover_2026 <- cover_2026 |>
+  mutate(
+    treatment = case_when(
+      row %in% 187:202 ~ "FHM",
+      row %in% 661:676 ~ "F",
+      row %in% 1145:1160 ~ "BF",
+      .default = treatment
+    ),
+    quadrat = case_when(
+      row %in% c(155, 819) ~ "3",
+      row == 156 ~ "4",
+      .default = quadrat
+    ),
+    cover_note = if_else(row %in% 661:676, "Plot inferred, entered as 100M C", NA)
+  )
+
+# Convert cover to numbers
+cover_2026 <- cover_2026 |>
+  mutate(across(trees:litter, as.numeric))

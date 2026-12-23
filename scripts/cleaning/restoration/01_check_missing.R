@@ -87,6 +87,42 @@ tags_2025 |>
   ) |>
   print(n = Inf)
 
+# Standardize 2026 site and treatment
+overstory_2026 <- overstory_2026 |>
+  mutate(
+    site = str_to_upper(str_trim(site)) |>
+      str_remove("^0+") |>
+      str_replace("UM$", "U"),
+    treatment = if_else(str_trim(plot) == "Control", "C", order_letters(plot))
+  )
+
+# 2026 entries that don't match any plot in the design
+overstory_2026 |>
+  anti_join(expected, by = c("site", "treatment")) |>
+  count(site, plot)
+
+# 2026 plots with no overstory data
+expected |>
+  anti_join(overstory_2026, by = c("site", "treatment"))
+
+# 2026 trees per plot
+overstory_2026 |>
+  count(site, treatment) |>
+  pivot_wider(names_from = site, values_from = n) |>
+  print(n = Inf)
+
+# 2026 rows with no species or DBH entered
+overstory_2026 |>
+  filter(is.na(species) | is.na(dbh)) |>
+  count(site, treatment, name = "blank_rows") |>
+  print(n = Inf)
+
+# Anything in the unnamed column
+overstory_2026 |>
+  filter(!is.na(`...7`)) |>
+  select(site, plot, tag, species, dbh, comments, `...7`) |>
+  print(n = Inf, width = Inf)
+
 #### Large Midstory ----
 
 # Load 2025 large midstory

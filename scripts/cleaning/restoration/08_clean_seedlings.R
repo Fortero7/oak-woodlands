@@ -17,7 +17,7 @@ seedlings_2025 <- read_csv(
   mutate(row = row_number()) |>
   bind_rows(
     read_csv(
-      here("data", "raw", "restoration", "2025", "additions_seedlings.csv"),
+      here("data", "raw", "restoration", "2025", "additions_seedlings_2025.csv"),
       col_types = cols(.default = "c")
     )
   )
